@@ -1,24 +1,27 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,194,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,271,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,306,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,192.220.34.66,443,192.220.34.66:443,Elite,308,US,United States,Los Angeles,"NTT America, Inc.",192.220.34.66
-http,34.43.46.91,80,34.43.46.91:80,Elite,417,US,United States,Mountain View,Google LLC,34.143.61.41
-http,34.43.46.91,443,34.43.46.91:443,Elite,533,??,Unknown,-,-,34.143.61.41
-http,65.109.184.151,8443,65.109.184.151:8443,Elite,775,FI,Finland,Helsinki,Hetzner Online GmbH,65.109.184.151
-http,154.92.133.66,8080,154.92.133.66:8080,Elite,781,JP,Japan,Tokyo,Stacks Inc,156.59.16.4
-http,165.154.7.156,8888,165.154.7.156:8888,Elite,799,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
-http,43.161.205.36,80,43.161.205.36:80,Elite,800,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
-http,4.144.146.21,80,4.144.146.21:80,Elite,888,SG,Singapore,Singapore,Microsoft Corporation,20.44.210.140
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1020,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,212.252.71.20,8080,212.252.71.20:8080,Elite,1221,TR,Turkey,Kilis,GUNEYDOGUTELEKOM,212.252.71.20
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1328,CM,Cameroon,Maroua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1329,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1360,??,Unknown,-,-,102.244.78.57
-http,109.122.240.157,8118,109.122.240.157:8118,Elite,1683,IR,Iran,Tehran,Avini cultural and Art Institute,109.122.240.157
-http,31.77.18.217,10000,31.77.18.217:10000,Elite,1828,SE,Sweden,Stockholm,Play2go - Fzco,31.77.18.217
-http,158.247.125.5,9443,158.247.125.5:9443,Elite,1992,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
-http,210.8.69.103,808,210.8.69.103:808,Elite,2211,AU,Australia,Sydney,AAPT Limited,210.8.69.103
-http,45.198.10.41,9191,45.198.10.41:9191,Elite,2253,ID,Indonesia,Jatiroto,PT Jaringan Lintas Artha,45.198.10.41
-http,75.109.189.86,8080,75.109.189.86:8080,Elite,2357,US,United States,Nacogdoches,Suddenlink Communications,75.109.189.86
-http,89.43.133.116,8080,89.43.133.116:8080,Elite,2458,SY,Syria,Ḩīsh,High Speed For Internet Services L.L.C,89.43.133.116
+http,167.99.8.113,8007,167.99.8.113:8007,Elite,53,US,United States,North Bergen,"DigitalOcean, LLC",167.99.8.113
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,70,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,34.43.46.91,443,34.43.46.91:443,Elite,303,US,United States,Mountain View,Google LLC,34.143.61.41
+http,129.153.97.250,9443,129.153.97.250:9443,Elite,326,US,United States,Phoenix,Oracle Corporation,129.153.97.250
+http,192.220.34.66,443,192.220.34.66:443,Elite,401,US,United States,Los Angeles,"NTT America, Inc.",192.220.34.66
+http,103.237.102.191,11111,103.237.102.191:11111,Elite,485,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
+http,173.212.207.102,1214,173.212.207.102:1214,Elite,771,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
+http,65.109.184.151,8443,65.109.184.151:8443,Elite,816,FI,Finland,Helsinki,Hetzner Online GmbH,65.109.184.151
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1032,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,43.161.205.36,80,43.161.205.36:80,Elite,1034,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
+http,107.191.40.150,2011,107.191.40.150:2011,Elite,1074,US,United States,Piscataway,The Constant Company,107.191.40.150
+http,154.92.133.66,8080,154.92.133.66:8080,Elite,1081,JP,Japan,Tokyo,Stacks Inc,156.59.16.4
+http,168.110.106.228,20202,168.110.106.228:20202,Elite,1086,KR,South Korea,Chuncheon,Oracle Corporation,192.253.229.199
+http,4.144.146.21,80,4.144.146.21:80,Elite,1136,SG,Singapore,Singapore,Microsoft Corporation,20.44.210.140
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1164,CM,Cameroon,Maroua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1184,??,Unknown,-,-,102.244.78.57
+http,120.136.23.176,8800,120.136.23.176:8800,Elite,1243,CN,China,Beijing,China Unicom Beijing Province Network,103.114.193.70
+http,120.136.23.176,9480,120.136.23.176:9480,Elite,1247,??,Unknown,-,-,103.114.193.79
+http,34.96.238.40,8080,34.96.238.40:8080,Elite,1253,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
+http,120.136.23.176,80,120.136.23.176:80,Elite,1397,??,Unknown,-,-,103.114.193.79
+http,137.31.54.52,9480,137.31.54.52:9480,Elite,1458,US,United States,San Jose,"ZSCALER, INC.",137.31.54.52
+http,181.78.195.137,999,181.78.195.137:999,Elite,1464,EC,Ecuador,Naranjito,Ufinet Panama S.A.,205.235.1.36
+http,104.105.4.195,10008,104.105.4.195:10008,Elite,1882,DE,Germany,Frankfurt am Main,"Akamai Technologies, Inc.",200.13.201.94
+http,42.112.14.230,2059,42.112.14.230:2059,Elite,2043,VN,Vietnam,Hanoi,Vietnam Internet Network Information Center,27.69.70.18
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,2338,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
+http,118.172.43.253,80,118.172.43.253:80,Elite,2436,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,118.172.43.253
