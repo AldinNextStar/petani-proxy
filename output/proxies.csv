@@ -1,28 +1,27 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,64,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,45.55.139.13,5533,45.55.139.13:5533,Elite,295,US,United States,Clifton,"DigitalOcean, LLC",45.55.139.13
+http,34.43.46.91,80,34.43.46.91:80,Elite,319,US,United States,Mountain View,Google LLC,34.143.48.191
+http,129.153.97.250,9443,129.153.97.250:9443,Elite,337,US,United States,Phoenix,Oracle Corporation,129.153.97.250
+http,34.43.46.91,443,34.43.46.91:443,Elite,366,??,Unknown,-,-,34.143.61.41
 http,173.212.207.102,1214,173.212.207.102:1214,Elite,474,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
-http,103.237.102.191,11111,103.237.102.191:11111,Elite,543,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
-http,138.186.201.77,8083,138.186.201.77:8083,Elite,572,MX,Mexico,Piedras Negras,Administradora de Servicios de Internet Sandur S.A. de C.V.,201.174.248.210
-http,143.255.86.106,999,143.255.86.106:999,Elite,583,VE,Venezuela,Mérida,Viginet C.A,161.22.39.12
-http,158.247.125.5,9443,158.247.125.5:9443,Elite,777,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
-http,45.232.211.130,999,45.232.211.130:999,Elite,892,CL,Chile,La Pintana,Nanotik Telecomunicaciones SPA,45.232.211.130
-http,165.22.99.36,8013,165.22.99.36:8013,Elite,1141,SG,Singapore,Singapore,"DigitalOcean, LLC",165.22.99.36
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1158,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1181,CM,Cameroon,Maroua,Orange CAM INTERNET,102.244.78.57
-http,77.42.95.221,8889,77.42.95.221:8889,Elite,1238,FI,Finland,Helsinki,Hetzner Online GmbH,187.14.115.240
-http,43.161.205.36,80,43.161.205.36:80,Elite,1271,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
-http,206.135.12.154,999,206.135.12.154:999,Elite,1435,MX,Mexico,Querétaro City,Ientc S De RL De CV,206.135.12.154
-http,187.243.251.66,999,187.243.251.66:999,Elite,1548,MX,Mexico,Ahome,"Mega Cable, S.A. de C.V.",187.243.251.66
-http,4.144.146.21,80,4.144.146.21:80,Elite,1593,SG,Singapore,Singapore,Microsoft Corporation,20.44.210.140
-http,89.175.174.210,8080,89.175.174.210:8080,Elite,1774,RU,Russia,Moscow,Mobile TeleSystems PJSC,89.175.174.210
-http,149.104.29.39,20000,149.104.29.39:20000,Elite,1832,HK,Hong Kong,Hong Kong,Cogent Communications,149.104.29.39
-http,181.115.67.3,999,181.115.67.3:999,Elite,1871,HN,Honduras,San Pedro Sula,"TELECOMUNICACIONES DE GUATEMALA, SOCIEDAD ANONIMA",181.119.101.117
-http,103.247.15.103,9090,103.247.15.103:9090,Elite,2123,ID,Indonesia,Mertoyudan,PT SELARAS CITRA TERABIT,103.247.15.103
-http,85.117.61.108,8080,85.117.61.108:8080,Elite,2169,GE,Georgia,Tbilisi,Caucasus Online Ltd.,85.117.61.108
-http,103.48.68.66,84,103.48.68.66:84,Elite,2177,IN,India,Hyderabad,Country Online Services PVT LTD,103.48.68.66
-http,1.0.251.99,8080,1.0.251.99:8080,Elite,2209,TH,Thailand,Tha Sala,TOT Public Company Limited,1.0.251.99
-http,113.192.48.195,7777,113.192.48.195:7777,Elite,2308,ID,Indonesia,Babakan,PT.Global Media Data Prima,113.192.48.195
-http,134.249.86.47,8080,134.249.86.47:8080,Elite,2356,UA,Ukraine,Kyiv,Kyivstar UA,134.249.86.47
-http,38.156.238.76,999,38.156.238.76:999,Elite,2378,DO,Dominican Republic,Santo Domingo Este,"BITNET DOMINICANA, S.R.L",38.156.238.74
-http,179.52.37.238,999,179.52.37.238:999,Elite,2382,DO,Dominican Republic,Santo Domingo,Compañía Dominicana de Teléfonos S. A.,179.52.37.238
-http,120.136.23.70,8800,120.136.23.70:8800,Elite,2418,CN,China,Beijing,China Unicom Beijing Province Network,103.114.193.75
-http,157.20.244.77,8080,157.20.244.77:8080,Elite,2473,ID,Indonesia,Tulungagung,PT.Global Media Data Prima,157.20.244.77
+http,103.237.102.191,11111,103.237.102.191:11111,Elite,504,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
+http,65.109.190.30,8080,65.109.190.30:8080,Elite,782,FI,Finland,Helsinki,Hetzner Online GmbH,65.109.190.30
+http,180.34.95.17,8080,180.34.95.17:8080,Elite,870,JP,Japan,Yokohama,NTT Communications Corporation,180.34.95.17
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1048,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,4.144.146.21,80,4.144.146.21:80,Elite,1266,SG,Singapore,Singapore,Microsoft Corporation,20.44.210.140
+http,102.0.42.136,8080,102.0.42.136:8080,Elite,1341,KE,Kenya,Nairobi,Airtel KE Mobile & Fixed Internet,102.0.42.136
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1390,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1400,CM,Cameroon,Maroua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1401,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1404,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8081,102.244.78.61:8081,Elite,1453,??,Unknown,-,-,102.244.78.57
+http,42.112.14.230,2081,42.112.14.230:2081,Elite,1544,VN,Vietnam,Hanoi,Vietnam Internet Network Information Center,116.104.52.59
+http,158.58.187.50,8080,158.58.187.50:8080,Elite,2078,IR,Iran,Tehran,Faraso Samaneh Pasargad Ltd.,158.58.187.50
+http,158.101.152.7,7890,158.101.152.7:7890,Elite,2140,JP,Japan,Tokyo,Oracle Corporation,158.101.152.7
+http,79.106.229.208,8989,79.106.229.208:8989,Elite,2145,AL,Albania,Peqin,DUR-ISP,79.106.229.208
+http,124.158.184.21,64999,124.158.184.21:64999,Elite,2157,ID,Indonesia,Jakarta,PT Jala Lintas Media,124.158.184.21
+http,103.230.150.58,8080,103.230.150.58:8080,Elite,2162,IN,India,Mharal Bk,Zess Networks Private Limited,103.230.150.58
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,2200,??,Unknown,-,-,102.244.78.57
+http,186.96.111.214,999,186.96.111.214:999,Elite,2234,CO,Colombia,San Martín,TV AZTECA SUCURSAL COLOMBIA,147.75.122.107
+http,36.94.149.149,8090,36.94.149.149:8090,Elite,2253,ID,Indonesia,Bogor,PT. Telekomunikasi Indonesia,36.64.2.214
