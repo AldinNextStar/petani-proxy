@@ -1,27 +1,23 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,64,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,45.55.139.13,5533,45.55.139.13:5533,Elite,295,US,United States,Clifton,"DigitalOcean, LLC",45.55.139.13
-http,34.43.46.91,80,34.43.46.91:80,Elite,319,US,United States,Mountain View,Google LLC,34.143.48.191
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,337,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,34.43.46.91,443,34.43.46.91:443,Elite,366,??,Unknown,-,-,34.143.61.41
-http,173.212.207.102,1214,173.212.207.102:1214,Elite,474,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
-http,103.237.102.191,11111,103.237.102.191:11111,Elite,504,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
-http,65.109.190.30,8080,65.109.190.30:8080,Elite,782,FI,Finland,Helsinki,Hetzner Online GmbH,65.109.190.30
-http,180.34.95.17,8080,180.34.95.17:8080,Elite,870,JP,Japan,Yokohama,NTT Communications Corporation,180.34.95.17
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1048,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,4.144.146.21,80,4.144.146.21:80,Elite,1266,SG,Singapore,Singapore,Microsoft Corporation,20.44.210.140
-http,102.0.42.136,8080,102.0.42.136:8080,Elite,1341,KE,Kenya,Nairobi,Airtel KE Mobile & Fixed Internet,102.0.42.136
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1390,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1400,CM,Cameroon,Maroua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1401,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1404,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8081,102.244.78.61:8081,Elite,1453,??,Unknown,-,-,102.244.78.57
-http,42.112.14.230,2081,42.112.14.230:2081,Elite,1544,VN,Vietnam,Hanoi,Vietnam Internet Network Information Center,116.104.52.59
-http,158.58.187.50,8080,158.58.187.50:8080,Elite,2078,IR,Iran,Tehran,Faraso Samaneh Pasargad Ltd.,158.58.187.50
-http,158.101.152.7,7890,158.101.152.7:7890,Elite,2140,JP,Japan,Tokyo,Oracle Corporation,158.101.152.7
-http,79.106.229.208,8989,79.106.229.208:8989,Elite,2145,AL,Albania,Peqin,DUR-ISP,79.106.229.208
-http,124.158.184.21,64999,124.158.184.21:64999,Elite,2157,ID,Indonesia,Jakarta,PT Jala Lintas Media,124.158.184.21
-http,103.230.150.58,8080,103.230.150.58:8080,Elite,2162,IN,India,Mharal Bk,Zess Networks Private Limited,103.230.150.58
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,2200,??,Unknown,-,-,102.244.78.57
-http,186.96.111.214,999,186.96.111.214:999,Elite,2234,CO,Colombia,San Martín,TV AZTECA SUCURSAL COLOMBIA,147.75.122.107
-http,36.94.149.149,8090,36.94.149.149:8090,Elite,2253,ID,Indonesia,Bogor,PT. Telekomunikasi Indonesia,36.64.2.214
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,216,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,34.43.46.91,80,34.43.46.91:80,Elite,260,??,Unknown,-,-,34.143.48.191
+http,209.97.150.167,3128,209.97.150.167:3128,Elite,265,US,United States,Clifton,"DigitalOcean, LLC",209.97.150.167
+http,34.43.46.91,443,34.43.46.91:443,Elite,271,US,United States,Mountain View,Google LLC,34.143.48.191
+http,103.237.102.191,11111,103.237.102.191:11111,Elite,636,DE,Germany,Frankfurt am Main,Zenlayer Inc,103.237.102.191
+http,128.199.202.122,8080,128.199.202.122:8080,Elite,975,SG,Singapore,Singapore,"DigitalOcean, LLC",128.199.202.122
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1092,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,158.101.152.7,7890,158.101.152.7:7890,Elite,1193,JP,Japan,Tokyo,Oracle Corporation,158.101.152.7
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1255,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1257,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8081,102.244.78.61:8081,Elite,1265,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8090,102.244.78.61:8090,Elite,1269,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1276,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1319,??,Unknown,-,-,102.244.78.57
+http,120.136.23.70,8800,120.136.23.70:8800,Elite,1352,CN,China,Beijing,China Unicom Beijing Province Network,103.114.193.65
+http,2.179.95.57,8080,2.179.95.57:8080,Elite,1586,IR,Iran,Tehran,Iran Telecommunication Company PJS,2.179.95.57
+http,43.161.205.36,80,43.161.205.36:80,Elite,1799,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
+http,116.104.52.124,2029,116.104.52.124:2029,Elite,1893,VN,Vietnam,Hanoi,Viettel Group,171.253.90.204
+http,38.172.181.51,999,38.172.181.51:999,Elite,2044,VE,Venezuela,Quíbor,Cogent Communications,154.3.77.4
+http,87.76.138.166,8080,87.76.138.166:8080,Elite,2077,TR,Turkey,Kilis,High Speed For Internet Services L.L.C,87.76.138.166
+http,38.194.246.34,999,38.194.246.34:999,Elite,2355,MX,Mexico,Los Ramírez,Cogent Communications,206.135.47.106
+http,173.212.207.102,1214,173.212.207.102:1214,Elite,2394,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
