@@ -1,18 +1,21 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,279,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,355,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,34.96.238.40,8080,34.96.238.40:8080,Elite,897,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,990,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,158.247.125.5,9443,158.247.125.5:9443,Elite,995,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
-http,165.154.7.156,8888,165.154.7.156:8888,Elite,1118,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
-http,218.207.164.174,7890,218.207.164.174:7890,Elite,1150,CN,China,Guangzhou,China Mobile communications corporation,91.243.81.114
-http,65.108.203.36,28080,65.108.203.36:28080,Elite,1182,FI,Finland,Helsinki,Hetzner Online GmbH,77.111.246.62
-http,65.108.203.35,28080,65.108.203.35:28080,Elite,1258,FI,Finland,Helsinki,Hetzner Online GmbH,77.111.246.26
-http,4.144.146.21,80,4.144.146.21:80,Elite,1342,SG,Singapore,Singapore,Microsoft Corporation,23.98.123.27
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1414,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1415,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1423,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1448,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1451,??,Unknown,-,-,102.244.78.57
-http,116.104.52.124,2038,116.104.52.124:2038,Elite,1705,VN,Vietnam,Hanoi,Viettel Group,116.104.52.59
-http,171.5.133.119,8080,171.5.133.119:8080,Elite,2449,TH,Thailand,Khu Khan,Advanced Wireless Network Company Limited,171.5.133.119
+http,34.43.46.91,80,34.43.46.91:80,Elite,247,US,United States,Mountain View,Google LLC,34.143.48.191
+http,34.43.46.91,443,34.43.46.91:443,Elite,252,??,Unknown,-,-,34.143.61.41
+http,178.62.10.54,10000,178.62.10.54:10000,Elite,533,GB,United Kingdom,Slough,"DigitalOcean, LLC",178.62.10.54
+http,4.144.146.21,80,4.144.146.21:80,Elite,973,SG,Singapore,Singapore,Microsoft Corporation,23.98.123.27
+http,158.247.125.5,9443,158.247.125.5:9443,Elite,1028,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
+http,103.226.138.230,1009,103.226.138.230:1009,Elite,1091,ID,Indonesia,Cicurug,PT Cloud Hosting Indonesia,103.226.138.230
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1223,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1227,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1231,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1234,??,Unknown,-,-,102.244.78.57
+http,158.58.187.50,8080,158.58.187.50:8080,Elite,1239,IR,Iran,Tehran,Faraso Samaneh Pasargad Ltd.,158.58.187.50
+http,204.168.225.55,8888,204.168.225.55:8888,Elite,1703,FI,Finland,Helsinki,Hetzner Online GmbH,104.28.222.18
+http,158.101.152.7,7890,158.101.152.7:7890,Elite,1724,JP,Japan,Tokyo,Oracle Corporation,158.101.152.7
+http,173.212.207.102,1214,173.212.207.102:1214,Elite,1756,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
+http,185.40.7.196,80,185.40.7.196:80,Elite,2049,FI,Finland,Helsinki,AI DATACENTER LIMITED,185.40.7.196
+http,122.54.135.210,2020,122.54.135.210:2020,Elite,2124,PH,Philippines,Manila,Philippine Long Distance Telephone Co.,122.54.135.210
+http,103.160.205.12,8081,103.160.205.12:8081,Elite,2153,ID,Indonesia,Gerung,PRIME,103.160.205.12
+http,37.187.109.70,10111,37.187.109.70:10111,Elite,2314,FR,France,Roubaix,OVH SAS,37.187.109.70
+http,181.114.61.17,8085,181.114.61.17:8085,Elite,2336,AR,Argentina,Villa Ramallo,INTERAIR,181.114.63.241
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,2497,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
