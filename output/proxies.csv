@@ -1,21 +1,11 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,122,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,222,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,353,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
-http,45.43.60.220,8080,45.43.60.220:8080,Elite,698,JP,Japan,Tokyo,Zenlayer Inc,45.43.60.220
-http,165.154.7.156,8888,165.154.7.156:8888,Elite,891,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
-http,4.144.146.21,80,4.144.146.21:80,Elite,985,SG,Singapore,Singapore,Microsoft Corporation,23.98.123.27
-http,165.22.99.36,8013,165.22.99.36:8013,Elite,1000,SG,Singapore,Singapore,"DigitalOcean, LLC",165.22.99.36
-http,187.190.58.152,8081,187.190.58.152:8081,Elite,1022,MX,Mexico,Culiacán,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",187.190.58.152
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1269,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1283,??,Unknown,-,-,102.244.78.57
-http,45.194.2.104,8080,45.194.2.104:8080,Elite,1309,IN,India,Noida,Infinivan Inc,45.194.2.104
-http,43.161.205.36,80,43.161.205.36:80,Elite,1324,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
-http,158.58.187.50,8080,158.58.187.50:8080,Elite,1437,IR,Iran,Tehran,Faraso Samaneh Pasargad Ltd.,158.58.187.50
-http,186.38.100.130,999,186.38.100.130:999,Elite,1582,AR,Argentina,Buenos Aires,Telefonica de Argentina,161.0.181.254
-http,222.127.232.128,9999,222.127.232.128:9999,Elite,1842,PH,Philippines,Lahug,GLBB,49.146.236.210
-http,173.212.207.102,1214,173.212.207.102:1214,Elite,1877,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
-http,43.249.227.186,83,43.249.227.186:83,Elite,2059,IN,India,Hyderabad,Pioneer Elabs Ltd.,43.249.227.186
-http,43.129.179.60,8118,43.129.179.60:8118,Elite,2105,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.129.179.60
-http,38.187.2.86,999,38.187.2.86:999,Elite,2226,PE,Peru,Lima,Nextnet S.A.C,38.187.2.82
-http,206.135.47.106,999,206.135.47.106:999,Elite,2484,MX,Mexico,Los Ramírez,GTT Americas,206.135.47.106
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,175,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,34.43.46.91,80,34.43.46.91:80,Elite,183,US,United States,Mountain View,Google LLC,34.143.61.41
+http,43.161.205.36,80,43.161.205.36:80,Elite,948,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
+http,161.35.70.249,80,161.35.70.249:80,Elite,971,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1174,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,158.58.187.50,8080,158.58.187.50:8080,Elite,1210,IR,Iran,Tehran,Faraso Samaneh Pasargad Ltd.,158.58.187.50
+http,4.144.146.21,80,4.144.146.21:80,Elite,1276,SG,Singapore,Singapore,Microsoft Corporation,23.98.123.27
+http,173.212.207.102,1214,173.212.207.102:1214,Elite,1380,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
+http,8.219.97.248,80,8.219.97.248:80,Elite,1682,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
+http,109.202.17.155,8090,109.202.17.155:8090,Elite,2254,RU,Russia,Novosibirsk,JSC Avantel. Novosibirsk network,109.202.17.155
