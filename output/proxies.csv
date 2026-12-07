@@ -1,16 +1,14 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,310,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,45.174.243.20,999,45.174.243.20:999,Elite,631,MX,Mexico,General Ortiz Ávila,Sistemas Y Soluciones De Campeche SAS De CV,45.174.243.20
-http,158.247.125.5,9443,158.247.125.5:9443,Elite,932,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
-http,47.254.213.60,1081,47.254.213.60:1081,Elite,955,MY,Malaysia,Kuala Lumpur,Alibaba Cloud LLC,47.254.213.60
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1056,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,65.108.203.35,18080,65.108.203.35:18080,Elite,1074,FI,Finland,Helsinki,Hetzner Online GmbH,77.111.247.80
-http,103.4.76.242,1111,103.4.76.242:1111,Elite,1075,ID,Indonesia,Bogor,PT Khazanah Net Indonesia,103.4.76.242
-http,77.42.95.221,8889,77.42.95.221:8889,Elite,1239,FI,Finland,Helsinki,Hetzner Online GmbH,187.14.61.28
-http,167.99.8.113,8011,167.99.8.113:8011,Elite,1400,US,United States,North Bergen,"DigitalOcean, LLC",167.99.8.113
-http,103.124.136.219,8080,103.124.136.219:8080,Elite,1438,ID,Indonesia,Subang,Global Media Data Prima,103.124.136.219
-http,45.153.165.86,999,45.153.165.86:999,Elite,2031,DO,Dominican Republic,Puerto Plata,Silkglobal Dominicana SRL,45.153.165.86
-http,38.41.0.60,11201,38.41.0.60:11201,Elite,2270,VE,Venezuela,Caracas,MDS TELECOM C.A.,38.41.27.150
-http,160.19.145.101,3127,160.19.145.101:3127,Elite,2301,ID,Indonesia,Demak,"Lintas Data Prima, PT",160.19.145.101
-http,177.242.147.118,999,177.242.147.118:999,Elite,2429,MX,Mexico,Puebla City,"Mega Cable, S.A. de C.V.",177.242.147.118
-http,158.58.187.50,8080,158.58.187.50:8080,Elite,2458,IR,Iran,Tehran,Faraso Samaneh Pasargad Ltd.,158.58.187.50
+http,167.99.8.113,8016,167.99.8.113:8016,Elite,44,US,United States,North Bergen,"DigitalOcean, LLC",167.99.8.113
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,73,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,204.168.225.55,8888,204.168.225.55:8888,Elite,504,FI,Finland,Helsinki,Hetzner Online GmbH,104.28.222.18
+http,161.22.37.18,999,161.22.37.18:999,Elite,545,VE,Venezuela,Los Dos Caminos,"THUNDERNET, C.A.",161.22.37.18
+http,158.58.187.50,8080,158.58.187.50:8080,Elite,1010,IR,Iran,Tehran,Faraso Samaneh Pasargad Ltd.,104.167.27.63
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1117,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1129,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1134,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1152,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,165.22.99.36,8015,165.22.99.36:8015,Elite,1193,SG,Singapore,Singapore,"DigitalOcean, LLC",165.22.99.36
+http,103.126.87.125,8090,103.126.87.125:8090,Elite,2013,ID,Indonesia,Trucuk,PT. Rasi Bintang Perkasa,103.126.87.125
+http,120.28.200.84,5050,120.28.200.84:5050,Elite,2314,PH,Philippines,Davao City,Globe Telecom,120.28.200.84
+http,202.183.236.220,8080,202.183.236.220:8080,Elite,2397,TH,Thailand,Yala,Advanced Wireless Network Company Limited,161.82.141.220
