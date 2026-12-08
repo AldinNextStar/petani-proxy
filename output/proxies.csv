@@ -1,14 +1,16 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,167.99.8.113,8016,167.99.8.113:8016,Elite,44,US,United States,North Bergen,"DigitalOcean, LLC",167.99.8.113
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,73,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,204.168.225.55,8888,204.168.225.55:8888,Elite,504,FI,Finland,Helsinki,Hetzner Online GmbH,104.28.222.18
-http,161.22.37.18,999,161.22.37.18:999,Elite,545,VE,Venezuela,Los Dos Caminos,"THUNDERNET, C.A.",161.22.37.18
-http,158.58.187.50,8080,158.58.187.50:8080,Elite,1010,IR,Iran,Tehran,Faraso Samaneh Pasargad Ltd.,104.167.27.63
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1117,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1129,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1134,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1152,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,165.22.99.36,8015,165.22.99.36:8015,Elite,1193,SG,Singapore,Singapore,"DigitalOcean, LLC",165.22.99.36
-http,103.126.87.125,8090,103.126.87.125:8090,Elite,2013,ID,Indonesia,Trucuk,PT. Rasi Bintang Perkasa,103.126.87.125
-http,120.28.200.84,5050,120.28.200.84:5050,Elite,2314,PH,Philippines,Davao City,Globe Telecom,120.28.200.84
-http,202.183.236.220,8080,202.183.236.220:8080,Elite,2397,TH,Thailand,Yala,Advanced Wireless Network Company Limited,161.82.141.220
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,222,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,209.97.150.167,3128,209.97.150.167:3128,Elite,228,US,United States,Clifton,"DigitalOcean, LLC",209.97.150.167
+http,204.168.225.55,8888,204.168.225.55:8888,Elite,737,FI,Finland,Helsinki,Hetzner Online GmbH,104.28.222.18
+http,158.247.125.5,9443,158.247.125.5:9443,Elite,819,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1125,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,158.58.187.50,8080,158.58.187.50:8080,Elite,1145,IR,Iran,Tehran,Faraso Samaneh Pasargad Ltd.,104.167.26.53
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1215,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8081,102.244.78.61:8081,Elite,1219,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1225,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1227,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1253,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1295,??,Unknown,-,-,102.244.78.57
+http,43.161.205.36,80,43.161.205.36:80,Elite,1623,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
+http,34.43.46.91,80,34.43.46.91:80,Elite,1761,US,United States,Mountain View,Google LLC,34.143.21.175
+http,185.181.8.174,808,185.181.8.174:808,Elite,1950,NL,Netherlands,Amsterdam,Kamatera Inc,103.45.247.206
