@@ -1,15 +1,14 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,34.43.46.91,443,34.43.46.91:443,Elite,283,US,United States,Mountain View,Google LLC,35.230.220.232
-http,34.43.46.91,80,34.43.46.91:80,Elite,334,??,Unknown,-,-,35.230.220.232
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,337,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,158.247.125.5,9443,158.247.125.5:9443,Elite,773,CO,Colombia,Bogotá,Oracle Corporation,158.247.125.5
-http,151.243.153.157,8118,151.243.153.157:8118,Elite,808,US,United States,Seattle,Black Apple,151.243.153.157
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1205,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,45.194.3.225,8080,45.194.3.225:8080,Elite,1384,IN,India,Noida,CtrlS,45.194.3.225
-http,185.181.8.174,808,185.181.8.174:808,Elite,1460,NL,Netherlands,Amsterdam,Kamatera Inc,103.45.247.206
-http,186.96.111.214,999,186.96.111.214:999,Elite,1469,CO,Colombia,Kennedy,TV AZTECA SUCURSAL COLOMBIA,147.75.122.107
-http,181.78.94.47,999,181.78.94.47:999,Elite,1696,PY,Paraguay,Asunción,Ufinet Paraguay S.A,181.78.94.45
-http,8.219.97.248,80,8.219.97.248:80,Elite,1865,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
-http,177.234.217.235,999,177.234.217.235:999,Elite,1923,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.92
-http,140.245.127.234,12088,140.245.127.234:12088,Elite,2043,SG,Singapore,Singapore,Oracle Corporation,171.25.193.82
-http,45.61.133.104,7777,45.61.133.104:7777,Elite,2236,US,United States,Las Vegas,RouterHosting LLC,193.176.84.36
+http,138.68.60.8,3128,138.68.60.8:3128,Elite,155,US,United States,Santa Clara,"DigitalOcean, LLC",138.68.60.8
+http,159.203.61.169,3128,159.203.61.169:3128,Elite,324,CA,Canada,Toronto,"DigitalOcean, LLC",159.203.61.169
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,337,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,43.161.205.36,80,43.161.205.36:80,Elite,870,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
+http,139.162.78.109,8080,139.162.78.109:8080,Elite,945,JP,Japan,Tokyo,"Akamai Technologies, Inc.",139.162.78.109
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1089,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,2.28.105.45,8888,2.28.105.45:8888,Elite,1155,DE,Germany,Falkenstein,Hetzner Online GmbH,45.192.34.63
+http,102.244.78.61,8081,102.244.78.61:8081,Elite,1307,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1319,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1332,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1358,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,2414,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,2440,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
