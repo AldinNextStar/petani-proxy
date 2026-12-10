@@ -1,14 +1,12 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,138.68.60.8,3128,138.68.60.8:3128,Elite,155,US,United States,Santa Clara,"DigitalOcean, LLC",138.68.60.8
-http,159.203.61.169,3128,159.203.61.169:3128,Elite,324,CA,Canada,Toronto,"DigitalOcean, LLC",159.203.61.169
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,337,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,43.161.205.36,80,43.161.205.36:80,Elite,870,HK,Hong Kong,Hong Kong,Shenzhen Tencent Computer Systems Company Limited,43.161.205.36
-http,139.162.78.109,8080,139.162.78.109:8080,Elite,945,JP,Japan,Tokyo,"Akamai Technologies, Inc.",139.162.78.109
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1089,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,2.28.105.45,8888,2.28.105.45:8888,Elite,1155,DE,Germany,Falkenstein,Hetzner Online GmbH,45.192.34.63
-http,102.244.78.61,8081,102.244.78.61:8081,Elite,1307,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1319,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1332,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1358,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,2414,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,2440,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,34.43.46.91,80,34.43.46.91:80,Elite,676,US,United States,Mountain View,Google LLC,34.143.61.41
+http,161.35.70.249,80,161.35.70.249:80,Elite,1041,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,1075,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1169,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1178,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1179,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1184,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1188,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1199,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,173.212.207.102,1214,173.212.207.102:1214,Elite,2127,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
+http,188.132.249.252,8080,188.132.249.252:8080,Elite,2228,TR,Turkey,Kilis,High Speed For Internet Services L.L.C,188.132.249.252
