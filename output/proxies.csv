@@ -1,12 +1,9 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,34.43.46.91,80,34.43.46.91:80,Elite,676,US,United States,Mountain View,Google LLC,34.143.61.41
-http,161.35.70.249,80,161.35.70.249:80,Elite,1041,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,1075,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1169,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1178,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1179,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1184,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1188,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1199,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,173.212.207.102,1214,173.212.207.102:1214,Elite,2127,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
-http,188.132.249.252,8080,188.132.249.252:8080,Elite,2228,TR,Turkey,Kilis,High Speed For Internet Services L.L.C,188.132.249.252
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,156,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,439,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
+http,161.35.70.249,80,161.35.70.249:80,Elite,686,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
+http,134.209.92.170,2244,134.209.92.170:2244,Elite,945,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1160,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,45.195.91.59,8080,45.195.91.59:8080,Elite,1334,IN,India,Noida,Real Time Data Services Private Limited,45.195.91.59
+http,173.212.207.102,1214,173.212.207.102:1214,Elite,1456,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
+http,34.43.46.91,80,34.43.46.91:80,Elite,2315,US,United States,Mountain View,Google LLC,34.143.48.191
