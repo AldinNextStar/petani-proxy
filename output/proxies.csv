@@ -1,24 +1,15 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,45,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,207.246.121.28,2011,207.246.121.28:2011,Elite,327,US,United States,Piscataway,Choopa,207.246.121.28
-http,34.43.46.91,443,34.43.46.91:443,Elite,387,??,Unknown,-,-,34.143.61.41
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,634,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
-http,186.219.129.131,8080,186.219.129.131:8080,Elite,738,BR,Brazil,Novo Hamburgo,Sebratel Tecnologia Ltda,186.219.129.131
-http,188.127.227.240,3129,188.127.227.240:3129,Elite,740,RU,Russia,Moscow,LLC Smart Ape,188.127.227.240
-http,217.154.195.87,8888,217.154.195.87:8888,Elite,749,DE,Germany,Berlin,IONOS SE,217.154.195.87
-http,134.209.92.170,2244,134.209.92.170:2244,Elite,753,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
-http,158.180.35.21,8888,158.180.35.21:8888,Elite,754,DE,Germany,Frankfurt am Main,Oracle Corporation,45.87.212.184
-http,43.167.10.150,8080,43.167.10.150:8080,Elite,801,JP,Japan,Tokyo,Shenzhen Tencent Computer Systems Company Limited,43.167.10.150
-http,34.43.46.91,80,34.43.46.91:80,Elite,992,US,United States,Mountain View,Google LLC,34.143.62.203
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1004,??,Unknown,-,-,102.244.78.57
-http,176.111.37.5,39811,176.111.37.5:39811,Elite,1018,HK,Hong Kong,Tsim Sha Tsui,Cogento Backbone Limited,176.111.37.5
-http,54.37.231.212,42313,54.37.231.212:42313,Elite,1024,FR,France,Roubaix,OVH SAS,54.37.231.212
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1031,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8081,102.244.78.61:8081,Elite,1051,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,165.154.7.156,8888,165.154.7.156:8888,Elite,1084,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1126,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,109.172.80.158,443,109.172.80.158:443,Elite,1270,NL,The Netherlands,Rotterdam,"RACKTECH CO., LTD.",104.28.219.182
-http,107.191.40.150,2011,107.191.40.150:2011,Elite,1380,US,United States,Piscataway,The Constant Company,107.191.40.150
-http,8.219.97.248,80,8.219.97.248:80,Elite,1393,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
-http,103.101.98.145,8080,103.101.98.145:8080,Elite,1508,BD,Bangladesh,Gulshan,BD Max Online,103.101.98.236
-http,103.187.147.106,3128,103.187.147.106:3128,Elite,2167,ID,Indonesia,Jakarta,Cloud Host Pte Ltd,103.187.147.106
+http,138.68.60.8,8080,138.68.60.8:8080,Elite,168,US,United States,Santa Clara,"DigitalOcean, LLC",138.68.60.8
+http,129.153.97.250,9443,129.153.97.250:9443,Elite,265,US,United States,Phoenix,Oracle Corporation,129.153.97.250
+http,34.43.46.91,80,34.43.46.91:80,Elite,327,US,United States,Mountain View,Google LLC,34.143.62.203
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,380,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1004,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1355,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1357,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1358,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1359,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1359,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1361,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8081,102.244.78.61:8081,Elite,1364,??,Unknown,-,-,102.244.78.57
+http,45.194.46.80,8080,45.194.46.80:8080,Elite,1411,IN,India,Noida,CtrlS,45.194.46.80
+http,158.180.35.21,8888,158.180.35.21:8888,Elite,1836,DE,Germany,Frankfurt am Main,Oracle Corporation,45.87.212.184
