@@ -1,9 +1,28 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,158.180.35.21,8888,158.180.35.21:8888,Elite,479,DE,Germany,Frankfurt am Main,Oracle Corporation,195.181.174.227
-http,161.35.70.249,3128,161.35.70.249:3128,Elite,521,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
-http,210.213.99.36,8081,210.213.99.36:8081,Elite,1281,PH,Philippines,Quezon City,Philippine Long Distance Telephone Co.,124.107.21.21
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1324,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,45.43.60.220,8080,45.43.60.220:8080,Elite,1373,JP,Japan,Tokyo,Zenlayer Inc,45.43.60.220
-http,190.97.250.230,999,190.97.250.230:999,Elite,1596,VE,Venezuela,Valle de La Pascua,Viginet C.A,190.97.250.230
-http,103.172.196.122,8080,103.172.196.122:8080,Elite,2025,ID,Indonesia,Pakis Krajan,CSNET,103.172.196.122
-http,160.25.174.3,8080,160.25.174.3:8080,Elite,2415,ID,Indonesia,Rejoagung,PT KANAL TELU MULTITEKNOLOGI,160.25.174.3
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,67,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,186.33.45.196,8080,186.33.45.196:8080,Elite,658,EC,Ecuador,Latacunga,Ufinet Panama S.A.,186.33.45.196
+http,177.66.42.70,999,177.66.42.70:999,Elite,783,BR,Brazil,Santo Cristo,Magnos A. Both e Cia Ltda,177.66.42.70
+http,185.146.138.164,8080,185.146.138.164:8080,Elite,854,SY,Syria,Al Ḩaffah,Abdul Rahman Mustafa trading as Alfateh Company for Communications,185.146.138.163
+http,54.37.231.212,42313,54.37.231.212:42313,Elite,873,FR,France,Roubaix,OVH SAS,54.37.231.212
+http,77.42.95.221,8888,77.42.95.221:8888,Elite,980,FI,Finland,Helsinki,Hetzner Online GmbH,92.119.17.202
+http,165.154.7.156,8888,165.154.7.156:8888,Elite,1038,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1091,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8081,102.244.78.61:8081,Elite,1097,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1098,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1105,??,Unknown,-,-,102.244.78.57
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1154,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,49.146.233.166,8081,49.146.233.166:8081,Elite,1234,PH,Philippines,Cebu City,Philippine Long Distance Telephone Co.,126.209.79.197
+http,119.28.14.23,2077,119.28.14.23:2077,Elite,1273,HK,Hong Kong,Hong Kong,ComsenzNet,119.28.14.23
+http,160.202.146.48,8080,160.202.146.48:8080,Elite,1280,BD,Bangladesh,Paltan,Antaranga Dot Com Ltd,160.202.146.48
+http,49.151.22.201,8080,49.151.22.201:8080,Elite,1286,PH,Philippines,Baguio City,Philippine Long Distance Telephone Co.,49.151.22.201
+http,157.20.239.127,9090,157.20.239.127:9090,Elite,1292,ID,Indonesia,Mojokerto,PT Era Network Indonesia,157.20.239.127
+http,160.250.151.164,80,160.250.151.164:80,Elite,1312,IN,India,Vadodara,Pacelink Network Private Limited,160.250.151.164
+http,119.2.44.96,8080,119.2.44.96:8080,Elite,1595,ID,Indonesia,Bogor,PT. Laxo Global Akses,119.2.45.100
+http,85.189.13.66,8080,85.189.13.66:8080,Elite,1915,SY,Syria,Aleppo,High Speed For Internet Services L.L.C,89.43.135.104
+http,177.234.217.235,999,177.234.217.235:999,Elite,2051,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.92
+http,203.150.128.37,8080,203.150.128.37:8080,Elite,2231,TH,Thailand,Vadhana,Internet Thailand Company Ltd,203.150.128.37
+http,180.180.156.70,443,180.180.156.70:443,Elite,2234,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,180.180.156.70
+http,45.5.119.17,999,45.5.119.17:999,Elite,2345,GT,Guatemala,Sanarate,Ufinet Panama S.A.,45.5.119.17
+http,163.61.225.180,1111,163.61.225.180:1111,Elite,2345,ID,Indonesia,Tistagede,PT. Jaringan Internet Terpadu,163.61.225.180
+http,103.175.202.138,8090,103.175.202.138:8090,Elite,2396,ID,Indonesia,Batulicin,PT Ameera Mega Buana,103.175.202.138
+http,181.204.39.202,26312,181.204.39.202:26312,Elite,2414,CO,Colombia,Cúcuta,EPM Telecomunicaciones S.A. E.S.P.,181.204.39.202
