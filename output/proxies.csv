@@ -1,12 +1,9 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,65,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,34.43.46.91,443,34.43.46.91:443,Elite,298,??,Unknown,-,-,34.143.61.41
-http,129.153.97.250,9443,129.153.97.250:9443,Elite,332,US,United States,Phoenix,Oracle Corporation,129.153.97.250
-http,34.43.46.91,80,34.43.46.91:80,Elite,378,US,United States,Mountain View,Google LLC,35.230.220.232
-http,54.37.231.212,42313,54.37.231.212:42313,Elite,684,FR,France,Roubaix,OVH SAS,54.37.231.212
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1096,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,1752,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
-http,188.127.227.240,3129,188.127.227.240:3129,Elite,1770,RU,Russia,Moscow,LLC Smart Ape,188.127.227.240
-http,151.243.153.157,8118,151.243.153.157:8118,Elite,2121,US,United States,Seattle,Black Apple,151.243.153.157
-http,38.41.27.150,11201,38.41.27.150:11201,Elite,2170,VE,Venezuela,Caracas,MDS TELECOM C.A.,38.41.27.150
-http,177.234.217.46,999,177.234.217.46:999,Elite,2262,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.42
+http,158.180.35.21,8888,158.180.35.21:8888,Elite,479,DE,Germany,Frankfurt am Main,Oracle Corporation,195.181.174.227
+http,161.35.70.249,3128,161.35.70.249:3128,Elite,521,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
+http,210.213.99.36,8081,210.213.99.36:8081,Elite,1281,PH,Philippines,Quezon City,Philippine Long Distance Telephone Co.,124.107.21.21
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1324,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,45.43.60.220,8080,45.43.60.220:8080,Elite,1373,JP,Japan,Tokyo,Zenlayer Inc,45.43.60.220
+http,190.97.250.230,999,190.97.250.230:999,Elite,1596,VE,Venezuela,Valle de La Pascua,Viginet C.A,190.97.250.230
+http,103.172.196.122,8080,103.172.196.122:8080,Elite,2025,ID,Indonesia,Pakis Krajan,CSNET,103.172.196.122
+http,160.25.174.3,8080,160.25.174.3:8080,Elite,2415,ID,Indonesia,Rejoagung,PT KANAL TELU MULTITEKNOLOGI,160.25.174.3
