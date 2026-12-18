@@ -1,23 +1,48 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,46.70.177.161,8080,46.70.177.161:8080,Elite,280,US,United States,Ashburn,Hosted Backbone,64.112.185.222
-http,46.70.177.130,6455,46.70.177.130:6455,Elite,283,US,United States,Ashburn,Hosted Backbone,64.112.185.222
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,312,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,46.70.165.138,5030,46.70.165.138:5030,Elite,321,US,United States,Ashburn,Hosted Backbone,64.112.185.221
-http,34.43.46.91,80,34.43.46.91:80,Elite,382,US,United States,Mountain View,Google LLC,34.143.18.43
-http,145.220.227.38,8080,145.220.227.38:8080,Elite,651,??,Unknown,-,-,145.220.227.38
-http,145.220.227.38,1081,145.220.227.38:1081,Elite,652,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
-http,145.220.227.27,1080,145.220.227.27:1080,Elite,652,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.27
-http,145.220.227.13,8080,145.220.227.13:8080,Elite,658,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
-http,34.43.46.91,443,34.43.46.91:443,Elite,694,??,Unknown,-,-,34.143.18.43
-http,145.220.227.23,1081,145.220.227.23:1081,Elite,712,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.23
-http,161.35.70.249,80,161.35.70.249:80,Elite,728,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
-http,139.135.170.12,8082,139.135.170.12:8082,Elite,958,PH,Philippines,Tarlac City,Converge Information and Communications Technology Solutions,139.135.170.12
-http,54.37.231.212,42313,54.37.231.212:42313,Elite,1282,FR,France,Roubaix,OVH SAS,54.37.231.212
-http,34.96.238.40,8080,34.96.238.40:8080,Elite,1295,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
-http,8.219.97.248,80,8.219.97.248:80,Elite,1298,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1339,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1350,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1372,??,Unknown,-,-,102.244.78.57
-http,192.203.193.249,8080,192.203.193.249:8080,Elite,1636,ID,Indonesia,Wirodayan,PT Josu Global Teknologi,192.203.193.249
-http,103.172.71.165,9191,103.172.71.165:9191,Elite,2073,ID,Indonesia,Colomadu,AZNET,103.172.71.165
-http,103.156.75.243,3125,103.156.75.243:3125,Elite,2380,ID,Indonesia,Gianyar,PT Trika Global Media,103.251.8.52
+http,38.7.22.165,999,38.7.22.165:999,Elite,435,MX,Mexico,Ciudad Hidalgo,Internet Telefonia Y TV De Michoacan SA De CV,38.7.22.165
+http,192.3.225.24,8080,192.3.225.24:8080,Elite,443,US,United States,Buffalo,HostPapa,192.3.225.24
+http,38.156.137.160,999,38.156.137.160:999,Elite,460,MX,Mexico,Espinal,Digy Networks S.a. De C.V,38.156.137.185
+http,206.135.20.94,999,206.135.20.94:999,Elite,563,MX,Mexico,San Pablo Huitzo,GTT Americas,206.135.20.94
+http,45.43.60.220,8080,45.43.60.220:8080,Elite,642,JP,Japan,Tokyo,Zenlayer Inc,45.43.60.220
+http,190.106.216.26,999,190.106.216.26:999,Elite,661,GT,Guatemala,San Andrés Sajcabajá,Comcel Guatemala S.A,190.106.216.26
+http,190.13.84.60,999,190.13.84.60:999,Elite,761,CO,Colombia,Zipaquirá,TV AZTECA SUCURSAL COLOMBIA,190.13.84.60
+http,109.206.245.18,8080,109.206.245.18:8080,Elite,966,HK,Hong Kong,Fo Tan,Cloudie Limited,109.206.245.18
+http,103.117.157.99,8080,103.117.157.99:8080,Elite,975,ID,Indonesia,Jakarta,PT Mora Telematika Indonesia,103.117.157.99
+http,103.172.118.107,8090,103.172.118.107:8090,Elite,988,ID,Indonesia,Tangerang,PT Global Internet Indonesia,103.172.118.107
+http,103.84.228.73,8080,103.84.228.73:8080,Elite,991,ID,Indonesia,Bandung,STARNET,103.84.228.73
+http,62.217.179.251,5555,62.217.179.251:5555,Elite,1022,RU,Russia,St Petersburg,BEGET.RU,62.217.179.251
+http,103.188.252.65,1234,103.188.252.65:1234,Elite,1031,ID,Indonesia,Ungaran,PT Data Lintas Media Indonesia,103.188.252.67
+http,180.180.156.95,8080,180.180.156.95:8080,Elite,1035,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,180.180.156.95
+http,125.25.33.137,8080,125.25.33.137:8080,Elite,1049,TH,Thailand,Bangkok,TOT Public Company Limited,125.25.33.137
+http,182.253.109.184,8080,182.253.109.184:8080,Elite,1055,ID,Indonesia,Semarang,Biznet Networks,182.253.109.184
+http,182.52.136.43,8080,182.52.136.43:8080,Elite,1061,TH,Thailand,Bangkok,TOT Public Company Limited,182.52.136.43
+http,103.131.19.30,8011,103.131.19.30:8011,Elite,1071,ID,Indonesia,Lamongan,PT Global Media Data Prima,103.131.19.30
+http,171.5.20.30,8080,171.5.20.30:8080,Elite,1171,TH,Thailand,Phuket,Advanced Wireless Network Company Limited,171.5.20.30
+http,186.235.255.220,8080,186.235.255.220:8080,Elite,1186,BR,Brazil,Canelinha,Tiago Silva Provedores ME,186.235.255.220
+http,103.77.189.138,8080,103.77.189.138:8080,Elite,1201,BD,Bangladesh,Narsingdi,NETSCOPE,103.77.189.138
+http,89.43.132.239,8080,89.43.132.239:8080,Elite,1247,SY,Syria,Ad Dānā,High Speed For Internet Services L.L.C,89.43.132.239
+http,43.252.107.46,8080,43.252.107.46:8080,Elite,1255,ID,Indonesia,Singosari,PT Lintas Data Prima,43.252.107.46
+http,160.202.146.84,8080,160.202.146.84:8080,Elite,1258,BD,Bangladesh,Paltan,Antaranga Dot Com Ltd,103.133.200.87
+http,165.99.86.236,8181,165.99.86.236:8181,Elite,1262,ID,Indonesia,Palu,PT Sandeq Media Teknologi,165.99.86.236
+http,160.22.200.70,8080,160.22.200.70:8080,Elite,1268,ID,Indonesia,Karawang,PT Karangmukti Global Netmedia,160.22.200.70
+http,157.66.236.209,1111,157.66.236.209:1111,Elite,1289,ID,Indonesia,Kediri,PT DHAHA PRIMA NET,157.66.236.209
+http,150.107.136.205,39843,150.107.136.205:39843,Elite,1401,ID,Indonesia,Jakarta,PT. Media Antar Nusa,150.107.136.205
+http,103.18.78.229,8080,103.18.78.229:8080,Elite,1407,ID,Indonesia,Bogor,PT Usaha Adi Sanggoro,103.18.78.229
+http,196.251.222.162,8103,196.251.222.162:8103,Elite,1425,ZA,South Africa,Brits,Info-Gro (PTY) Ltd,196.251.222.162
+http,123.25.234.148,8090,123.25.234.148:8090,Elite,1454,VN,Vietnam,Can Tho,VietNam Post and Telecom Corporation,123.25.234.148
+http,113.53.29.48,80,113.53.29.48:80,Elite,1614,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,113.53.29.48
+http,180.148.25.46,8181,180.148.25.46:8181,Elite,1678,ID,Indonesia,Ngamprah,PT GIGA NETWORK INDONESIA,180.148.25.46
+http,104.36.236.101,8080,104.36.236.101:8080,Elite,1693,US,United States,Kennewick,Desert Winds Wireless,104.36.233.5
+http,103.217.108.231,8080,103.217.108.231:8080,Elite,1699,BD,Bangladesh,Dhaka,Dot Internet,103.217.108.231
+http,103.131.146.22,8080,103.131.146.22:8080,Elite,1720,BD,Bangladesh,Charāmaddi,Plexus Cloud,103.131.146.22
+http,202.154.19.50,3125,202.154.19.50:3125,Elite,1725,ID,Indonesia,Soko,DIGITNET,202.154.19.50
+http,103.166.153.234,8080,103.166.153.234:8080,Elite,1798,BD,Bangladesh,Narayanganj,Netzone Computers,103.138.123.20
+http,45.236.107.106,808,45.236.107.106:808,Elite,1805,EC,Ecuador,Quito,Eliana Vanessa Morocho Oña,45.236.107.105
+http,163.223.117.201,7777,163.223.117.201:7777,Elite,1828,ID,Indonesia,Kuningan,PT Signall Network Nusantara,163.223.117.201
+http,160.19.18.173,3125,160.19.18.173:3125,Elite,1899,ID,Indonesia,Kresek,PT Indo Telemedia Solusi,160.19.18.173
+http,157.20.239.127,9090,157.20.239.127:9090,Elite,2079,ID,Indonesia,Mojokerto,PT Era Network Indonesia,157.20.239.127
+http,163.223.118.99,8087,163.223.118.99:8087,Elite,2179,ID,Indonesia,Dumai,PT Dra Net Solution,163.223.118.38
+http,170.245.132.83,999,170.245.132.83:999,Elite,2256,PY,Paraguay,Asunción,"MACHADO BAEZ, NERY JAVIER",170.245.132.83
+http,103.161.130.167,8080,103.161.130.167:8080,Elite,2277,ID,Indonesia,Kresek,PT Jaringan Internet Nusantara,103.161.130.167
+http,201.62.125.142,8080,201.62.125.142:8080,Elite,2360,BR,Brazil,Rio Claro,Claro NXT Telecomunicacoes Ltda,201.62.125.142
+http,103.156.114.46,8080,103.156.114.46:8080,Elite,2441,ID,Indonesia,Tangerang,MYREPUBLIC,103.156.114.46
