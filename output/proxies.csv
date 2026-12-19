@@ -1,18 +1,9 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,234,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,145.220.227.38,8080,145.220.227.38:8080,Elite,614,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
-http,145.220.227.23,1081,145.220.227.23:1081,Elite,621,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.23
-http,45.225.207.164,999,45.225.207.164:999,Elite,763,CL,Chile,Las Cabras,Netdelsur Telecomunicaciones SPA,151.241.83.2
-http,165.154.7.156,8888,165.154.7.156:8888,Elite,899,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
-http,176.88.191.237,8080,176.88.191.237:8080,Elite,1073,TR,Turkey,Istanbul,Superonline Iletisim Hizmetleri A.S.,176.88.191.237
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1094,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,54.37.231.212,42313,54.37.231.212:42313,Elite,1102,FR,France,Roubaix,OVH SAS,54.37.231.212
-http,45.43.60.220,8080,45.43.60.220:8080,Elite,1271,JP,Japan,Tokyo,Zenlayer Inc,45.43.60.220
-http,154.201.127.46,8080,154.201.127.46:8080,Elite,1354,IN,India,Noida,Real Time Data Services Private Limited,154.201.127.46
-http,177.52.221.101,999,177.52.221.101:999,Elite,1374,DO,Dominican Republic,Santiago de los Caballeros,"TELERY NETWORKS, S.R.L",177.52.221.98
-http,8.219.97.248,80,8.219.97.248:80,Elite,1563,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
-http,103.147.77.212,8080,103.147.77.212:8080,Elite,1693,ID,Indonesia,Madiun,TRIDATA,103.147.77.212
-http,126.209.112.164,8082,126.209.112.164:8082,Elite,1835,PH,Philippines,Hinapalanan,Infinivan Incorporated,126.209.112.164
-http,173.212.207.102,1214,173.212.207.102:1214,Elite,2064,FR,France,Lauterbourg,Contabo GmbH,173.212.207.102
-http,87.76.138.219,8080,87.76.138.219:8080,Elite,2088,TR,Turkey,Kilis,High Speed For Internet Services L.L.C,87.76.138.219
-http,38.137.204.165,999,38.137.204.165:999,Elite,2252,PE,Peru,Huaral,Movistar dedicated and Yachay telecommunications,38.137.204.163
+http,198.199.86.11,3128,198.199.86.11:3128,Elite,61,US,United States,North Bergen,"DigitalOcean, LLC",198.199.86.11
+http,107.191.40.150,2011,107.191.40.150:2011,Elite,64,US,United States,Piscataway,The Constant Company,107.191.40.150
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,76,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,145.220.227.23,1081,145.220.227.23:1081,Elite,472,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.23
+http,45.68.63.201,999,45.68.63.201:999,Elite,977,HN,Honduras,San Pedro Sula,PIT HONDURAS S. DE R.L. DE C.V,45.68.63.149
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1199,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,8.219.97.248,80,8.219.97.248:80,Elite,1546,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
+http,193.38.224.169,8081,193.38.224.169:8081,Elite,2132,ES,Spain,Madrid,Citelia s.a.,193.38.224.169
