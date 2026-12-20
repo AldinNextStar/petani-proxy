@@ -1,20 +1,18 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,198.199.86.11,3128,198.199.86.11:3128,Elite,53,US,United States,North Bergen,"DigitalOcean, LLC",198.199.86.11
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,64,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,190.94.245.234,8080,190.94.245.234:8080,Elite,406,VE,Venezuela,Caracas,IFX Networks Venezuela C.A.,190.94.245.234
-http,145.220.227.13,8080,145.220.227.13:8080,Elite,422,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
-http,145.220.227.23,1081,145.220.227.23:1081,Elite,440,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.23
-http,161.35.70.249,3128,161.35.70.249:3128,Elite,526,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
-http,145.220.227.18,8080,145.220.227.18:8080,Elite,577,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
-http,145.220.227.13,1081,145.220.227.13:1081,Elite,597,??,Unknown,-,-,145.220.227.13
-http,139.59.1.14,8080,139.59.1.14:8080,Elite,1010,IN,India,Bengaluru,DIGITALOCEAN,139.59.1.14
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1114,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,187.172.50.220,999,187.172.50.220:999,Elite,1167,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.50.220
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1171,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8089,102.244.78.61:8089,Elite,1186,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1193,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1205,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8084,102.244.78.61:8084,Elite,1212,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1247,??,Unknown,-,-,102.244.78.57
-http,77.42.95.221,8888,77.42.95.221:8888,Elite,2331,FI,Finland,Helsinki,Hetzner Online GmbH,187.13.210.129
-http,177.234.217.235,999,177.234.217.235:999,Elite,2429,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.92
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,286,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,145.220.227.23,1081,145.220.227.23:1081,Elite,660,??,Unknown,-,-,145.220.227.23
+http,145.220.227.18,1081,145.220.227.18:1081,Elite,670,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
+http,145.220.227.13,8080,145.220.227.13:8080,Elite,675,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
+http,145.220.227.38,1081,145.220.227.38:1081,Elite,692,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
+http,145.220.227.23,8080,145.220.227.23:8080,Elite,808,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.23
+http,165.154.7.156,8888,165.154.7.156:8888,Elite,826,HK,Hong Kong,Hong Kong,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.7.156
+http,145.220.227.18,8080,145.220.227.18:8080,Elite,849,??,Unknown,-,-,145.220.227.18
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1045,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,43.167.221.153,8080,43.167.221.153:8080,Elite,1310,JP,Japan,Tokyo,Shenzhen Tencent Computer Systems Company Limited,43.167.221.153
+http,102.244.78.61,8089,102.244.78.61:8089,Elite,1329,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1357,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1361,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1368,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1395,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1400,??,Unknown,-,-,102.244.78.57
+http,185.225.43.28,8085,185.225.43.28:8085,Elite,2207,SY,Syria,Shaykh Miskīn,sy-samaweb,185.225.43.28
