@@ -1,16 +1,14 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,198.199.86.11,3128,198.199.86.11:3128,Elite,45,US,United States,North Bergen,"DigitalOcean, LLC",198.199.86.11
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,74,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,134.209.92.170,2244,134.209.92.170:2244,Elite,415,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
-http,145.220.227.38,1081,145.220.227.38:1081,Elite,425,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
-http,161.35.70.249,3128,161.35.70.249:3128,Elite,496,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1118,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1119,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8090,102.244.78.61:8090,Elite,1169,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1301,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,38.156.246.1,999,38.156.246.1:999,Elite,1664,DO,Dominican Republic,El Factor,Sequre Networks SRL,38.156.246.1
-http,111.125.242.34,80,111.125.242.34:80,Elite,1979,IN,India,Mumbai,Microscan Internet Limited,111.125.242.34
-http,38.41.0.62,11201,38.41.0.62:11201,Elite,2100,VE,Venezuela,Caracas,MDS TELECOM C.A.,38.41.27.150
-http,116.80.49.78,6000,116.80.49.78:6000,Elite,2168,JP,Japan,Shinjuku,InfoSphere,116.80.49.78
-http,43.224.171.232,8080,43.224.171.232:8080,Elite,2172,ID,Indonesia,Denpasar,"Internet Madju Abad Millenindo, PT",43.224.171.232
-http,177.234.217.235,999,177.234.217.235:999,Elite,2285,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.92
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,302,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,190.94.245.234,8080,190.94.245.234:8080,Elite,612,VE,Venezuela,Caracas,IFX Networks Venezuela C.A.,190.94.245.234
+http,145.220.227.38,8080,145.220.227.38:8080,Elite,681,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
+http,145.220.227.13,1080,145.220.227.13:1080,Elite,703,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
+http,145.220.227.18,1081,145.220.227.18:1081,Elite,716,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
+http,45.134.81.36,38080,45.134.81.36:38080,Elite,1034,HK,Hong Kong,Hong Kong,Zenlayer Inc,45.134.81.36
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1041,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,177.234.247.211,999,177.234.247.211:999,Elite,1542,EC,Ecuador,Santo Domingo de los Colorados,Ufinet Panama S.A.,177.234.247.211
+http,38.103.250.107,8080,38.103.250.107:8080,Elite,1578,ID,Indonesia,Kudus,PT Erajaya Telco Indonesia / Eratel /Eratelindo,38.103.250.107
+http,38.7.18.105,999,38.7.18.105:999,Elite,1637,MX,Mexico,La Huacana,Internet Telefonia Y TV De Michoacan SA De CV,38.7.18.105
+http,188.132.249.103,8080,188.132.249.103:8080,Elite,1817,TR,Turkey,Kilis,High Speed For Internet Services L.L.C,201.4.69.45
+http,49.151.182.69,8082,49.151.182.69:8082,Elite,2356,PH,Philippines,Clark Freeport Zone,Philippine Long Distance Telephone Co.,49.151.182.69
+http,124.217.0.75,8082,124.217.0.75:8082,Elite,2363,PH,Philippines,Cebu City,Philippine Long Distance Telephone Co.,124.217.0.75
