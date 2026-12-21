@@ -1,51 +1,16 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,172,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,190.112.193.64,999,190.112.193.64:999,Elite,443,DO,Dominican Republic,Jarabacoa,"LAUAM MEGARED TELECOM, S.R.L.",200.35.152.27
-http,134.209.92.170,2244,134.209.92.170:2244,Elite,537,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
-http,145.220.227.23,1081,145.220.227.23:1081,Elite,553,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.23
-http,145.220.227.18,1081,145.220.227.18:1081,Elite,574,??,Unknown,-,-,145.220.227.18
-http,145.220.227.18,8080,145.220.227.18:8080,Elite,577,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
-http,152.231.29.36,999,152.231.29.36:999,Elite,816,CO,Colombia,Cali,Ufinet Panama S.A.,152.231.29.34
-http,23.138.88.96,999,23.138.88.96:999,Elite,855,PR,Puerto Rico,Adjuntas,Alphanet Corp,23.138.88.97
-http,187.172.50.220,999,187.172.50.220:999,Elite,947,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.50.220
-http,103.124.137.171,8080,103.124.137.171:8080,Elite,1141,ID,Indonesia,Ungaran,Global Media Data Prima,103.124.137.171
-http,180.191.143.6,8085,180.191.143.6:8085,Elite,1145,PH,Philippines,Talavera,Globe Telecom,180.191.143.6
-http,45.198.32.137,8080,45.198.32.137:8080,Elite,1278,ID,Indonesia,Weleri,PT Global Media Data Prima,45.198.32.137
-http,123.25.234.148,8090,123.25.234.148:8090,Elite,1305,VN,Vietnam,Can Tho,VietNam Post and Telecom Corporation,123.25.234.148
-http,165.16.58.130,8080,165.16.58.130:8080,Elite,1307,LY,Libya,Tripoli,Aljeel Aljadeed For Technology,165.16.58.130
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1312,??,Unknown,-,-,102.244.78.57
-http,160.202.146.48,8080,160.202.146.48:8080,Elite,1320,BD,Bangladesh,Paltan,Antaranga Dot Com Ltd,160.202.146.49
-http,181.78.174.14,8080,181.78.174.14:8080,Elite,1333,CO,Colombia,Bogotá,Ufinet Panama S.A.,181.78.174.14
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1340,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,181.119.238.58,999,181.119.238.58:999,Elite,1345,PY,Paraguay,Yuty,Ufinet Paraguay S.A,181.119.238.58
-http,187.172.122.19,999,187.172.122.19:999,Elite,1365,MX,Mexico,Mazatlán,Uninet S.A. de C.V.,187.172.122.19
-http,103.131.146.22,8080,103.131.146.22:8080,Elite,1446,BD,Bangladesh,Charāmaddi,Plexus Cloud,103.131.146.22
-http,185.27.144.74,999,185.27.144.74:999,Elite,1473,DO,Dominican Republic,Santo Domingo Este,Airtime Technology SRL,185.27.144.74
-http,187.62.191.3,61456,187.62.191.3:61456,Elite,1488,BR,Brazil,Bariri,Conexao Networks Provedor de Internet,187.62.191.3
-http,1.4.141.44,80,1.4.141.44:80,Elite,1512,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,1.4.141.44
-http,161.22.33.195,999,161.22.33.195:999,Elite,1535,VE,Venezuela,Caracas,"THUNDERNET, C.A",161.22.33.195
-http,103.232.20.225,8080,103.232.20.225:8080,Elite,1563,ID,Indonesia,Pasuruan,PT Terabyte Network Indonesia,103.232.20.134
-http,192.147.114.171,8080,192.147.114.171:8080,Elite,1579,ID,Indonesia,Surabaya,PT Global Asta Systelematika,192.147.114.171
-http,38.41.27.150,11201,38.41.27.150:11201,Elite,1582,VE,Venezuela,Caracas,MDS TELECOM C.A.,38.41.27.150
-http,181.57.171.254,8095,181.57.171.254:8095,Elite,1591,CO,Colombia,Bogotá,Telmex Colombia S.A.,181.57.171.254
-http,177.136.44.193,54443,177.136.44.193:54443,Elite,1617,BR,Brazil,Salvador,TASCOM TELECOMUNICAÇÕES LTDA,177.136.32.202
-http,181.209.125.189,999,181.209.125.189:999,Elite,1674,AR,Argentina,Benavídez,ARSAT - Empresa Argentina de Soluciones Satelitales S.A,181.209.125.186
-http,103.162.16.74,8080,103.162.16.74:8080,Elite,1683,ID,Indonesia,Pati,PT Mega Data Perkasa,103.162.16.7
-http,183.88.218.225,8080,183.88.218.225:8080,Elite,1702,TH,Thailand,Kanchanaburi,Triple T Broadband Public Company Limited,183.88.218.225
-http,202.1.24.114,8090,202.1.24.114:8090,Elite,1754,ID,Indonesia,Brebes,PT Global Media Jaringan Nasional,202.1.24.114
-http,151.243.153.157,8118,151.243.153.157:8118,Elite,1757,US,United States,Seattle,Black Apple,151.243.153.157
-http,177.52.221.116,999,177.52.221.116:999,Elite,1824,DO,Dominican Republic,Santiago de los Caballeros,"TELERY NETWORKS, S.R.L",177.52.221.114
-http,103.14.151.22,8080,103.14.151.22:8080,Elite,1883,BD,Bangladesh,Narsingdi,IP Communications Limited,103.14.151.163
-http,186.33.41.48,999,186.33.41.48:999,Elite,1914,EC,Ecuador,Guayaquil,Ufinet Panama S.A.,45.229.16.121
-http,191.44.71.200,8080,191.44.71.200:8080,Elite,2092,NL,The Netherlands,Amsterdam,High Speed For Internet Services L.L.C,185.113.226.130
-http,102.0.18.120,8080,102.0.18.120:8080,Elite,2245,KE,Kenya,Nairobi,Airtel KE Mobile & Fixed Internet,102.0.18.120
-http,193.33.157.149,8085,193.33.157.149:8085,Elite,2259,SY,Syria,Aleppo,High Speed For Internet Services L.L.C,79.98.32.149
-http,177.234.247.211,999,177.234.247.211:999,Elite,2279,EC,Ecuador,Santo Domingo de los Colorados,Ufinet Panama S.A.,177.234.247.211
-http,163.52.18.155,8087,163.52.18.155:8087,Elite,2280,PH,Philippines,Makati City,United Eight Internet Exchange Systems Corporation,163.52.18.154
-http,201.4.65.9,8080,201.4.65.9:8080,Elite,2296,TR,Turkey,Adana,High Speed For Internet Services L.L.C,201.4.65.9
-http,201.4.69.134,8080,201.4.69.134:8080,Elite,2302,TR,Turkey,Kilis,High Speed For Internet Services L.L.C,201.4.69.134
-http,85.117.61.120,8080,85.117.61.120:8080,Elite,2427,GE,Georgia,Tbilisi,Caucasus Online Ltd.,85.117.61.120
-http,69.171.214.160,999,69.171.214.160:999,Elite,2444,MX,Mexico,Cortazar,Ipxo LLC,69.171.214.174
-http,103.124.136.70,8080,103.124.136.70:8080,Elite,2465,ID,Indonesia,Subang,Global Media Data Prima,103.124.136.70
-http,203.14.18.246,8080,203.14.18.246:8080,Elite,2477,ID,Indonesia,Metro,PT Izzinet Metro Multimedia,203.14.18.246
-http,103.51.204.190,8080,103.51.204.190:8080,Elite,2492,ID,Indonesia,Gatak,"Lintas Data Prima, PT",103.51.204.190
+http,198.199.86.11,3128,198.199.86.11:3128,Elite,45,US,United States,North Bergen,"DigitalOcean, LLC",198.199.86.11
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,74,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,134.209.92.170,2244,134.209.92.170:2244,Elite,415,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
+http,145.220.227.38,1081,145.220.227.38:1081,Elite,425,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
+http,161.35.70.249,3128,161.35.70.249:3128,Elite,496,DE,Germany,Frankfurt am Main,"DigitalOcean, LLC",161.35.70.249
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1118,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1119,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8090,102.244.78.61:8090,Elite,1169,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1301,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,38.156.246.1,999,38.156.246.1:999,Elite,1664,DO,Dominican Republic,El Factor,Sequre Networks SRL,38.156.246.1
+http,111.125.242.34,80,111.125.242.34:80,Elite,1979,IN,India,Mumbai,Microscan Internet Limited,111.125.242.34
+http,38.41.0.62,11201,38.41.0.62:11201,Elite,2100,VE,Venezuela,Caracas,MDS TELECOM C.A.,38.41.27.150
+http,116.80.49.78,6000,116.80.49.78:6000,Elite,2168,JP,Japan,Shinjuku,InfoSphere,116.80.49.78
+http,43.224.171.232,8080,43.224.171.232:8080,Elite,2172,ID,Indonesia,Denpasar,"Internet Madju Abad Millenindo, PT",43.224.171.232
+http,177.234.217.235,999,177.234.217.235:999,Elite,2285,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.92
