@@ -1,14 +1,33 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,302,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,190.94.245.234,8080,190.94.245.234:8080,Elite,612,VE,Venezuela,Caracas,IFX Networks Venezuela C.A.,190.94.245.234
-http,145.220.227.38,8080,145.220.227.38:8080,Elite,681,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
-http,145.220.227.13,1080,145.220.227.13:1080,Elite,703,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
-http,145.220.227.18,1081,145.220.227.18:1081,Elite,716,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
-http,45.134.81.36,38080,45.134.81.36:38080,Elite,1034,HK,Hong Kong,Hong Kong,Zenlayer Inc,45.134.81.36
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1041,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,177.234.247.211,999,177.234.247.211:999,Elite,1542,EC,Ecuador,Santo Domingo de los Colorados,Ufinet Panama S.A.,177.234.247.211
-http,38.103.250.107,8080,38.103.250.107:8080,Elite,1578,ID,Indonesia,Kudus,PT Erajaya Telco Indonesia / Eratel /Eratelindo,38.103.250.107
-http,38.7.18.105,999,38.7.18.105:999,Elite,1637,MX,Mexico,La Huacana,Internet Telefonia Y TV De Michoacan SA De CV,38.7.18.105
-http,188.132.249.103,8080,188.132.249.103:8080,Elite,1817,TR,Turkey,Kilis,High Speed For Internet Services L.L.C,201.4.69.45
-http,49.151.182.69,8082,49.151.182.69:8082,Elite,2356,PH,Philippines,Clark Freeport Zone,Philippine Long Distance Telephone Co.,49.151.182.69
-http,124.217.0.75,8082,124.217.0.75:8082,Elite,2363,PH,Philippines,Cebu City,Philippine Long Distance Telephone Co.,124.217.0.75
+http,40.160.36.112,999,40.160.36.112:999,Elite,132,US,United States,Reston,OVH SAS,40.160.36.112
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,200,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,134.209.92.170,2244,134.209.92.170:2244,Elite,518,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
+http,145.220.227.18,8080,145.220.227.18:8080,Elite,532,??,Unknown,-,-,145.220.227.18
+http,145.220.227.18,1081,145.220.227.18:1081,Elite,561,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.18
+http,145.220.227.23,8080,145.220.227.23:8080,Elite,580,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.23
+http,165.22.99.36,8007,165.22.99.36:8007,Elite,1079,SG,Singapore,Singapore,"DigitalOcean, LLC",165.22.99.36
+http,163.223.118.99,8087,163.223.118.99:8087,Elite,1085,ID,Indonesia,Dumai,PT Dra Net Solution,163.223.118.38
+http,43.252.106.99,8080,43.252.106.99:8080,Elite,1118,ID,Indonesia,Pekuncen,PT Lintas Data Prima,43.252.106.99
+http,201.4.68.113,8080,201.4.68.113:8080,Elite,1122,TR,Turkey,Adana,High Speed For Internet Services L.L.C,201.4.68.113
+http,103.161.130.167,8080,103.161.130.167:8080,Elite,1126,ID,Indonesia,Kresek,PT Jaringan Internet Nusantara,103.161.130.167
+http,138.2.217.100,8888,138.2.217.100:8888,Elite,1169,US,United States,Ashburn,Oracle Corporation,138.2.217.100
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1294,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,83.98.145.109,8080,83.98.145.109:8080,Elite,1325,NL,The Netherlands,Naaldwijk,High Speed For Internet Services L.L.C,116.204.166.48
+http,103.217.108.231,8080,103.217.108.231:8080,Elite,1331,BD,Bangladesh,Dhaka,Dot Internet,103.217.108.231
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1350,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8084,102.244.78.61:8084,Elite,1354,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1367,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1375,??,Unknown,-,-,102.244.78.57
+http,122.54.119.79,8080,122.54.119.79:8080,Elite,1448,PH,Philippines,Makati City,Philippine Long Distance Telephone Co.,122.54.119.79
+http,49.151.127.10,5050,49.151.127.10:5050,Elite,1707,PH,Philippines,Baguio City,Philippine Long Distance Telephone Co.,49.151.127.10
+http,82.117.211.42,8085,82.117.211.42:8085,Elite,1750,RS,Serbia,Ečka,Serbia BroadBand,82.117.211.42
+http,151.237.84.9,8080,151.237.84.9:8080,Elite,1829,BG,Bulgaria,Belasitsa,Netroniks EOOD,151.237.84.9
+http,38.137.199.11,999,38.137.199.11:999,Elite,1932,PE,Peru,Chiclayo,TELECABLE CHICLIN DEL VALLES,38.137.199.3
+http,180.180.156.96,80,180.180.156.96:80,Elite,1978,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,180.180.156.96
+http,200.62.244.92,999,200.62.244.92:999,Elite,1991,PE,Peru,Lima,America Movil Peru S.A.C.,200.62.244.93
+http,81.25.226.250,808,81.25.226.250:808,Elite,2086,UA,Ukraine,Odesa,Skyline ISP,81.25.226.250
+http,180.191.23.171,8081,180.191.23.171:8081,Elite,2088,PH,Philippines,Cabanatuan City,Globe Telecom,112.207.174.33
+http,38.226.251.66,999,38.226.251.66:999,Elite,2167,AR,Argentina,San Juan,SAN JUAN INNOVA S.E.,38.226.251.66
+http,175.106.15.186,8989,175.106.15.186:8989,Elite,2179,ID,Indonesia,Jakarta,Quantum Dist Cyber,175.106.15.186
+http,181.78.170.205,999,181.78.170.205:999,Elite,2287,CO,Colombia,Bogotá,Ufinet Panama S.A.,181.78.170.201
+http,171.253.93.203,2053,171.253.93.203:2053,Elite,2332,VN,Vietnam,Hanoi,Viettel Corporation,171.253.88.221
