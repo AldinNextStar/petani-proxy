@@ -1,13 +1,21 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,233,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,145.220.227.23,1081,145.220.227.23:1081,Elite,577,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.23
-http,145.220.227.13,8080,145.220.227.13:8080,Elite,589,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.13
-http,145.220.227.38,1081,145.220.227.38:1081,Elite,589,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.38
-http,170.80.243.118,999,170.80.243.118:999,Elite,690,MX,Mexico,Nuevo Ideal,TV CABLE DEL GUADIANA S.A DE C.V.,170.80.243.118
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1140,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,193.38.224.169,8081,193.38.224.169:8081,Elite,1220,ES,Spain,Madrid,Citelia s.a.,193.38.224.169
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1325,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,1581,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
-http,38.196.216.19,999,38.196.216.19:999,Elite,1614,DO,Dominican Republic,Boca Chica,Cogent Communications,38.196.216.21
-http,43.167.221.153,8080,43.167.221.153:8080,Elite,2081,JP,Japan,Tokyo,Shenzhen Tencent Computer Systems Company Limited,43.167.221.153
-http,121.101.130.135,8181,121.101.130.135:8181,Elite,2470,ID,Indonesia,Temanggung,PT SELARAS CITRA TERABIT,121.101.130.135
+http,172.252.125.10,80,172.252.125.10:80,Elite,210,UA,Ukraine,Kiev,2E TELEKOMUNIKASYON LTD STI,172.252.125.10
+http,198.46.190.59,5050,198.46.190.59:5050,Elite,227,US,United States,Dallas,HostPapa,198.46.190.59
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,424,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,217.154.195.87,8888,217.154.195.87:8888,Elite,800,DE,Germany,Berlin,IONOS SE,217.154.195.87
+http,38.19.212.233,999,38.19.212.233:999,Elite,929,CO,Colombia,Pitalito,Sinergy Soluciones Integrales,38.19.212.235
+http,34.96.238.40,8080,34.96.238.40:8080,Elite,987,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1082,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,116.68.162.174,8080,116.68.162.174:8080,Elite,1129,ID,Indonesia,Kediri,PT. Sumber Data Indonesia,116.68.162.174
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1310,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1327,??,Unknown,-,-,102.244.78.57
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,1672,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
+http,200.126.94.179,999,200.126.94.179:999,Elite,1686,CL,Chile,Quirihue,Telefonica del Sur S.A.,200.126.94.179
+http,161.22.33.195,999,161.22.33.195:999,Elite,1713,VE,Venezuela,Caracas,"THUNDERNET, C.A",161.22.33.195
+http,103.140.167.232,8080,103.140.167.232:8080,Elite,1807,BD,Bangladesh,Sonargaon,Access Communication,103.140.167.232
+http,103.30.193.21,8080,103.30.193.21:8080,Elite,1960,ID,Indonesia,South Jakarta,PT Telindo Flash Mediatama,103.30.193.21
+http,1.4.141.40,80,1.4.141.40:80,Elite,2001,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,1.4.141.40
+http,102.68.128.211,8080,102.68.128.211:8080,Elite,2005,LY,Libya,Tripoli,"LTT Autonomous System, Tripoli Libya",102.68.128.197
+http,206.135.47.110,999,206.135.47.110:999,Elite,2029,MX,Mexico,Los Ramírez,GTT Americas,206.135.47.106
+http,102.204.151.210,8080,102.204.151.210:8080,Elite,2031,KE,Kenya,Litein,KONNEKT Smart Life LTD,102.204.151.210
+http,181.119.238.58,999,181.119.238.58:999,Elite,2050,PY,Paraguay,Yuty,Ufinet Paraguay S.A,181.119.238.58
