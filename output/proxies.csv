@@ -1,13 +1,8 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,232,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,198.199.86.11,3128,198.199.86.11:3128,Elite,304,US,United States,North Bergen,"DigitalOcean, LLC",198.199.86.11
-http,134.209.92.170,2244,134.209.92.170:2244,Elite,611,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
-http,151.243.153.157,8118,151.243.153.157:8118,Elite,953,US,United States,Seattle,Black Apple,151.243.153.157
-http,20.235.56.94,8080,20.235.56.94:8080,Elite,1092,IN,India,Chennai,Microsoft Corporation,20.235.56.94
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1298,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1312,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1315,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1323,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,95.211.153.77,2346,95.211.153.77:2346,Elite,2023,NL,The Netherlands,Haarlem,LeaseWeb Netherlands B.V.,95.211.153.77
-http,8.219.97.248,80,8.219.97.248:80,Elite,2105,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
-http,200.110.105.25,999,200.110.105.25:999,Elite,2366,MX,Mexico,Yahualica de González Gallo,Wistarip S De RL De CV,200.110.105.2
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,140,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,134.209.92.170,2244,134.209.92.170:2244,Elite,877,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
+http,20.235.56.94,8080,20.235.56.94:8080,Elite,1175,IN,India,Chennai,Microsoft Corporation,20.235.56.94
+http,8.219.97.248,80,8.219.97.248:80,Elite,1300,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1340,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,154.201.126.44,8080,154.201.126.44:8080,Elite,1670,IN,India,Noida,CtrlS,154.201.126.44
+http,151.243.153.157,8118,151.243.153.157:8118,Elite,1986,US,United States,Seattle,Black Apple,151.243.153.157
