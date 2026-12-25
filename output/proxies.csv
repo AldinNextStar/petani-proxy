@@ -1,24 +1,12 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,246,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,51.225.148.97,443,51.225.148.97:443,Elite,663,DE,Germany,Berlin,Amazon Data Services European Sovereign Cloud GmbH,51.225.148.97
-http,20.46.182.95,8080,20.46.182.95:8080,Elite,666,JP,Japan,Tokyo,Microsoft Corporation,20.46.182.95
-http,51.225.148.97,80,51.225.148.97:80,Elite,675,??,Unknown,-,-,51.225.148.97
-http,65.109.189.103,443,65.109.189.103:443,Elite,701,FI,Finland,Helsinki,Hetzner Online GmbH,65.109.189.103
-http,194.224.186.253,8000,194.224.186.253:8000,Elite,801,ES,Spain,Terrassa,TDENET (Red de servicios IP),194.224.186.252
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1253,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1262,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1276,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1279,??,Unknown,-,-,102.244.78.57
-http,149.86.132.179,8085,149.86.132.179:8085,Elite,1658,TR,Türkiye,Selçuklu,Gibirnet Iletisim Hizmetleri Sanayi VE Ticaret Limited Sirketi,149.86.132.179
-http,181.78.195.136,999,181.78.195.136:999,Elite,1687,EC,Ecuador,Naranjito,Ufinet Panama S.A.,205.235.1.36
-http,37.187.109.70,10111,37.187.109.70:10111,Elite,1699,FR,France,Roubaix,OVH SAS,37.187.109.70
-http,169.239.208.70,8989,169.239.208.70:8989,Elite,1865,ZA,South Africa,Cape Town,Interworks Wireless Solutions,169.239.208.3
-http,89.251.21.175,8080,89.251.21.175:8080,Elite,1919,TR,Turkey,Kilis,High Speed For Internet Services L.L.C,89.251.21.175
-http,177.234.217.45,999,177.234.217.45:999,Elite,1945,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.42
-http,195.13.182.211,20612,195.13.182.211:20612,Elite,1961,LV,Latvia,Riga,SIA Tet,195.13.182.211
-http,1.20.101.30,80,1.20.101.30:80,Elite,2196,TH,Thailand,Phibun Mangsahan,TOT Public Company Limited,1.20.101.30
-http,116.204.166.51,8080,116.204.166.51:8080,Elite,2225,TR,Turkey,Antakya,High Speed For Internet Services L.L.C,116.204.166.51
-http,171.5.20.30,8080,171.5.20.30:8080,Elite,2315,TH,Thailand,Phuket,Advanced Wireless Network Company Limited,171.5.20.30
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,2356,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
-http,121.241.64.115,8080,121.241.64.115:8080,Elite,2401,IN,India,Budhāna,Tata Communications Limited,121.241.64.115
-http,49.145.119.242,9999,49.145.119.242:9999,Elite,2426,PH,Philippines,Cebu City,Philippine Long Distance Telephone Co.,49.145.119.242
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,193,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,134.209.92.170,2244,134.209.92.170:2244,Elite,542,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,676,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
+http,20.46.182.95,8080,20.46.182.95:8080,Elite,720,JP,Japan,Tokyo,Microsoft Corporation,20.46.182.95
+http,43.160.246.6,8888,43.160.246.6:8888,Elite,1026,SG,Singapore,Singapore,Shenzhen Tencent Computer Systems Company Limited,43.160.246.6
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1241,??,Unknown,-,-,102.244.78.57
+http,182.95.139.61,8080,182.95.139.61:8080,Elite,1298,IN,India,Durg,Bharti Airtel Limited,183.87.218.138
+http,121.241.64.115,8080,121.241.64.115:8080,Elite,1321,IN,India,Budhāna,Tata Communications Limited,121.241.64.115
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1448,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1458,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,187.146.84.148,8080,187.146.84.148:8080,Elite,1821,MX,Mexico,Córdoba,Uninet S.A. de C.V.,187.146.84.148
