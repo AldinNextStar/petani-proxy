@@ -1,16 +1,24 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,149,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,20.46.182.95,8080,20.46.182.95:8080,Elite,755,JP,Japan,Tokyo,Microsoft Corporation,20.46.182.95
-http,177.234.217.84,999,177.234.217.84:999,Elite,1004,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.83
-http,34.96.238.40,8080,34.96.238.40:8080,Elite,1114,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1229,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1305,??,Unknown,-,-,102.244.78.57
-http,154.26.238.196,80,154.26.238.196:80,Elite,1407,US,United States,Rancho Cucamonga,Starcloud Global Pte. LTD,154.26.238.196
-http,45.167.125.62,999,45.167.125.62:999,Elite,1449,CO,Colombia,Popayán,Sepcom Comunicaciones SAS,45.167.125.62
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1549,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,103.186.168.162,8080,103.186.168.162:8080,Elite,1582,ID,Indonesia,Jakarta,PT Solnet Indonesia,103.186.168.162
-http,154.88.132.50,8080,154.88.132.50:8080,Elite,2041,DO,Dominican Republic,Santiago de los Caballeros,"DOMINICAN CABLE GROUP DCG, S.R.L.",154.88.132.50
-http,210.8.69.106,808,210.8.69.106:808,Elite,2338,AU,Australia,Forest Lodge,AAPT Limited,210.8.69.106
-http,43.160.246.6,8888,43.160.246.6:8888,Elite,2345,SG,Singapore,Singapore,Shenzhen Tencent Computer Systems Company Limited,43.160.246.6
-http,163.52.18.237,8087,163.52.18.237:8087,Elite,2435,PH,Philippines,Makati City,United Eight Internet Exchange Systems Corporation,163.52.18.234
-http,103.131.146.22,8080,103.131.146.22:8080,Elite,2479,BD,Bangladesh,Charāmaddi,Plexus Cloud,103.131.146.22
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,366,??,Unknown,-,-,20.98.234.24
+http,65.109.189.103,443,65.109.189.103:443,Elite,768,??,Unknown,-,-,65.109.189.103
+http,43.160.246.6,8888,43.160.246.6:8888,Elite,1107,??,Unknown,-,-,43.160.246.6
+http,103.76.46.131,8080,103.76.46.131:8080,Elite,1335,??,Unknown,-,-,103.76.46.131
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1347,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1363,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1382,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1385,??,Unknown,-,-,102.244.78.57
+http,117.211.10.123,8080,117.211.10.123:8080,Elite,1417,??,Unknown,-,-,117.211.10.123
+http,38.211.24.89,7777,38.211.24.89:7777,Elite,1458,??,Unknown,-,-,38.211.24.89
+http,49.151.182.69,8082,49.151.182.69:8082,Elite,1469,??,Unknown,-,-,49.151.182.69
+http,112.208.174.83,8080,112.208.174.83:8080,Elite,1557,??,Unknown,-,-,112.208.174.83
+http,89.251.21.35,8080,89.251.21.35:8080,Elite,1675,??,Unknown,-,-,89.251.21.35
+http,113.53.29.142,80,113.53.29.142:80,Elite,1940,??,Unknown,-,-,113.53.29.142
+http,126.209.79.148,8082,126.209.79.148:8082,Elite,1958,??,Unknown,-,-,126.209.79.148
+http,109.172.80.158,443,109.172.80.158:443,Elite,1958,??,Unknown,-,-,104.28.219.181
+http,102.0.14.30,8080,102.0.14.30:8080,Elite,1972,??,Unknown,-,-,102.0.14.30
+http,165.99.239.62,7080,165.99.239.62:7080,Elite,2160,??,Unknown,-,-,165.99.239.62
+http,206.135.47.107,999,206.135.47.107:999,Elite,2173,??,Unknown,-,-,206.135.47.106
+http,49.146.233.166,8081,49.146.233.166:8081,Elite,2174,??,Unknown,-,-,49.146.233.166
+http,122.54.226.216,8082,122.54.226.216:8082,Elite,2245,??,Unknown,-,-,122.54.226.216
+http,210.8.69.106,808,210.8.69.106:808,Elite,2321,??,Unknown,-,-,210.8.69.106
+http,103.41.88.182,83,103.41.88.182:83,Elite,2358,??,Unknown,-,-,103.41.88.182
