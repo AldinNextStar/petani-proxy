@@ -1,18 +1,10 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,125,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,294,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
-http,134.209.92.170,2244,134.209.92.170:2244,Elite,542,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
-http,94.130.195.125,8080,94.130.195.125:8080,Elite,573,DE,Germany,Nuremberg,Hetzner Online GmbH,94.130.195.125
-http,34.96.238.40,8080,34.96.238.40:8080,Elite,1152,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1186,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1194,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1195,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1202,??,Unknown,-,-,102.244.78.57
-http,212.200.223.89,8080,212.200.223.89:8080,Elite,1295,RS,Serbia,Novi Sad,TELEKOM SRBIJA a.d.,212.200.223.89
-http,154.26.238.45,80,154.26.238.45:80,Elite,1419,US,United States,Rancho Cucamonga,Starcloud Global Pte. LTD,154.26.238.45
-http,74.50.211.62,8080,74.50.211.62:8080,Elite,1525,MM,Myanmar,Kalemyo,Nine Communications Company Limited,74.50.211.62
-http,121.241.64.115,8080,121.241.64.115:8080,Elite,1569,IN,India,Budhāna,Tata Communications Limited,121.241.64.115
-http,185.222.30.155,31623,185.222.30.155:31623,Elite,1943,IN,India,Mumbai,Anton Levin,185.222.30.155
-http,41.139.144.185,8090,41.139.144.185:8090,Elite,1966,KE,Kenya,Nairobi,Safaricom Limited,41.139.144.185
-http,115.69.216.2,9911,115.69.216.2:9911,Elite,2037,ID,Indonesia,Jagirsidosermo,DWP Customer Surabaya,36.93.221.197
-http,171.5.20.30,8080,171.5.20.30:8080,Elite,2062,TH,Thailand,Phuket,Advanced Wireless Network Company Limited,171.5.20.30
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,173,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,194.224.186.253,8000,194.224.186.253:8000,Elite,777,ES,Spain,Terrassa,TDENET (Red de servicios IP),194.224.186.252
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1251,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1254,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,209.61.77.50,999,209.61.77.50:999,Elite,1848,PE,Peru,Lima,Nextnet S.A.C,209.61.77.49
+http,210.213.99.36,8081,210.213.99.36:8081,Elite,1879,PH,Philippines,Quezon City,Philippine Long Distance Telephone Co.,124.107.21.21
+http,45.195.91.59,8080,45.195.91.59:8080,Elite,1884,IN,India,Noida,Real Time Data Services Private Limited,45.195.91.59
+http,38.19.212.233,999,38.19.212.233:999,Elite,2131,CO,Colombia,Pitalito,Sinergy Soluciones Integrales,38.19.212.235
+http,189.203.181.34,8080,189.203.181.34:8080,Elite,2355,MX,Mexico,Mexico City,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",189.203.181.34
