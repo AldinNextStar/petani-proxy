@@ -1,10 +1,16 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,173,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,194.224.186.253,8000,194.224.186.253:8000,Elite,777,ES,Spain,Terrassa,TDENET (Red de servicios IP),194.224.186.252
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1251,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1254,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,209.61.77.50,999,209.61.77.50:999,Elite,1848,PE,Peru,Lima,Nextnet S.A.C,209.61.77.49
-http,210.213.99.36,8081,210.213.99.36:8081,Elite,1879,PH,Philippines,Quezon City,Philippine Long Distance Telephone Co.,124.107.21.21
-http,45.195.91.59,8080,45.195.91.59:8080,Elite,1884,IN,India,Noida,Real Time Data Services Private Limited,45.195.91.59
-http,38.19.212.233,999,38.19.212.233:999,Elite,2131,CO,Colombia,Pitalito,Sinergy Soluciones Integrales,38.19.212.235
-http,189.203.181.34,8080,189.203.181.34:8080,Elite,2355,MX,Mexico,Mexico City,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",189.203.181.34
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,60,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,154.26.238.196,80,154.26.238.196:80,Elite,599,US,United States,Rancho Cucamonga,Starcloud Global Pte. LTD,154.26.238.196
+http,206.135.47.110,999,206.135.47.110:999,Elite,925,MX,Mexico,Los Ramírez,GTT Americas,206.135.47.106
+http,217.154.195.87,8888,217.154.195.87:8888,Elite,945,DE,Germany,Berlin,IONOS SE,217.154.195.87
+http,38.226.243.145,8080,38.226.243.145:8080,Elite,1232,ID,Indonesia,Santosa,PT Putra Garsel Interkoneksi,38.226.243.145
+http,103.18.78.229,8080,103.18.78.229:8080,Elite,1315,ID,Indonesia,Bogor,PT Usaha Adi Sanggoro,103.18.78.229
+http,103.82.20.76,8080,103.82.20.76:8080,Elite,1404,VN,Vietnam,Dich Vong,INETACADEMY,14.251.140.164
+http,124.217.109.153,8082,124.217.109.153:8082,Elite,1718,PH,Philippines,Manila,Philippine Long Distance Telephone Co.,124.217.109.153
+http,45.167.124.161,999,45.167.124.161:999,Elite,1966,CO,Colombia,Popayán,Sepcom Comunicaciones SAS,45.167.124.161
+http,126.209.13.13,8087,126.209.13.13:8087,Elite,2041,PH,Philippines,Manila,Infinivan Incorporated,126.209.13.13
+http,116.80.49.76,6000,116.80.49.76:6000,Elite,2148,JP,Japan,Shinjuku,InfoSphere,116.80.49.76
+http,181.79.57.57,8080,181.79.57.57:8080,Elite,2158,CO,Colombia,Ciudad Bolívar,IFX Corporation,181.79.57.57
+http,8.219.97.248,80,8.219.97.248:80,Elite,2175,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
+http,157.15.186.123,8181,157.15.186.123:8181,Elite,2205,ID,Indonesia,Sumberjeruk,HAPPYINET,157.15.186.123
+http,201.4.64.248,8080,201.4.64.248:8080,Elite,2225,TR,Turkey,Adana,High Speed For Internet Services L.L.C,201.4.64.248
