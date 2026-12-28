@@ -1,16 +1,17 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,60,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,154.26.238.196,80,154.26.238.196:80,Elite,599,US,United States,Rancho Cucamonga,Starcloud Global Pte. LTD,154.26.238.196
-http,206.135.47.110,999,206.135.47.110:999,Elite,925,MX,Mexico,Los Ramírez,GTT Americas,206.135.47.106
-http,217.154.195.87,8888,217.154.195.87:8888,Elite,945,DE,Germany,Berlin,IONOS SE,217.154.195.87
-http,38.226.243.145,8080,38.226.243.145:8080,Elite,1232,ID,Indonesia,Santosa,PT Putra Garsel Interkoneksi,38.226.243.145
-http,103.18.78.229,8080,103.18.78.229:8080,Elite,1315,ID,Indonesia,Bogor,PT Usaha Adi Sanggoro,103.18.78.229
-http,103.82.20.76,8080,103.82.20.76:8080,Elite,1404,VN,Vietnam,Dich Vong,INETACADEMY,14.251.140.164
-http,124.217.109.153,8082,124.217.109.153:8082,Elite,1718,PH,Philippines,Manila,Philippine Long Distance Telephone Co.,124.217.109.153
-http,45.167.124.161,999,45.167.124.161:999,Elite,1966,CO,Colombia,Popayán,Sepcom Comunicaciones SAS,45.167.124.161
-http,126.209.13.13,8087,126.209.13.13:8087,Elite,2041,PH,Philippines,Manila,Infinivan Incorporated,126.209.13.13
-http,116.80.49.76,6000,116.80.49.76:6000,Elite,2148,JP,Japan,Shinjuku,InfoSphere,116.80.49.76
-http,181.79.57.57,8080,181.79.57.57:8080,Elite,2158,CO,Colombia,Ciudad Bolívar,IFX Corporation,181.79.57.57
-http,8.219.97.248,80,8.219.97.248:80,Elite,2175,SG,Singapore,Singapore,Alibaba Cloud (Singapore) Private Limited,8.219.64.236
-http,157.15.186.123,8181,157.15.186.123:8181,Elite,2205,ID,Indonesia,Sumberjeruk,HAPPYINET,157.15.186.123
-http,201.4.64.248,8080,201.4.64.248:8080,Elite,2225,TR,Turkey,Adana,High Speed For Internet Services L.L.C,201.4.64.248
+http,134.209.92.170,2244,134.209.92.170:2244,Elite,757,??,Unknown,-,-,134.209.92.170
+http,45.174.76.182,999,45.174.76.182:999,Elite,1128,??,Unknown,-,-,45.174.76.182
+http,103.68.215.119,8080,103.68.215.119:8080,Elite,1161,??,Unknown,-,-,103.68.215.119
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1326,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1328,??,Unknown,-,-,102.244.78.57
+http,177.53.153.168,999,177.53.153.168:999,Elite,1332,??,Unknown,-,-,132.255.239.34
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1343,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1345,??,Unknown,-,-,102.244.78.57
+http,103.82.20.76,8080,103.82.20.76:8080,Elite,1541,??,Unknown,-,-,27.73.174.84
+http,121.241.64.115,8080,121.241.64.115:8080,Elite,1748,??,Unknown,-,-,121.241.64.115
+http,66.175.235.158,8118,66.175.235.158:8118,Elite,1859,??,Unknown,-,-,204.8.96.118
+http,103.161.130.167,8080,103.161.130.167:8080,Elite,2149,??,Unknown,-,-,103.161.130.167
+http,38.226.243.145,8080,38.226.243.145:8080,Elite,2152,??,Unknown,-,-,38.226.243.145
+http,189.240.205.130,8080,189.240.205.130:8080,Elite,2174,??,Unknown,-,-,189.240.205.130
+http,103.86.117.222,8080,103.86.117.222:8080,Elite,2226,??,Unknown,-,-,103.86.116.234
+http,210.8.69.106,808,210.8.69.106:808,Elite,2376,??,Unknown,-,-,210.8.69.106
