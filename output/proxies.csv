@@ -1,10 +1,28 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,161.22.33.94,999,161.22.33.94:999,Elite,627,VE,Venezuela,Caracas,"THUNDERNET, C.A",161.22.33.94
-http,27.72.244.228,8080,27.72.244.228:8080,Elite,1325,VN,Vietnam,Hanoi,Newass2011xDSLHN,27.72.244.228
-http,177.234.217.43,999,177.234.217.43:999,Elite,1500,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.42
-http,177.128.115.198,999,177.128.115.198:999,Elite,1959,CL,Chile,Melipilla,Binet Networking Data Limitada,177.128.115.195
-http,38.226.251.66,999,38.226.251.66:999,Elite,2112,AR,Argentina,San Juan,SAN JUAN INNOVA S.E.,38.226.251.66
-http,106.104.177.158,60808,106.104.177.158:60808,Elite,2131,TW,Taiwan,Houli,Digital United Inc.,106.104.177.158
-http,181.78.195.137,999,181.78.195.137:999,Elite,2274,EC,Ecuador,Naranjito,Ufinet Panama S.A.,205.235.1.36
-http,161.22.33.195,999,161.22.33.195:999,Elite,2384,VE,Venezuela,Caracas,"THUNDERNET, C.A",161.22.33.195
-http,201.77.108.25,999,201.77.108.25:999,Elite,2419,MX,Mexico,Ciudad Jimenez,Raul Duarte Urita,201.77.108.80
+http,170.80.200.246,999,170.80.200.246:999,Elite,332,DO,Dominican Republic,Santiago de los Caballeros,"RUDDY GONZALEZ DIGITAL MEDIA DOMINICANA, RGDIMAX, S.R.L",170.80.200.246
+http,38.210.160.159,8080,38.210.160.159:8080,Elite,364,CR,Costa Rica,San José,"Comunicaciones Metropolitanas METROCOM, S.A.",38.210.160.159
+http,134.209.92.170,2244,134.209.92.170:2244,Elite,452,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
+http,194.224.186.252,8000,194.224.186.252:8000,Elite,723,ES,Spain,Terrassa,TDENET (Red de servicios IP),194.224.186.252
+http,190.97.250.230,999,190.97.250.230:999,Elite,901,VE,Venezuela,Valle de La Pascua,Viginet C.A,190.97.250.230
+http,103.151.17.209,8080,103.151.17.209:8080,Elite,1004,IN,India,Aurangabad,Riyaz Internet Service Private Limited,103.151.17.42
+http,200.60.102.51,8080,200.60.102.51:8080,Elite,1020,PE,Peru,Santiago de Surco,Telefonica del Peru S.A.A.,200.60.102.51
+http,217.154.195.87,8888,217.154.195.87:8888,Elite,1136,DE,Germany,Berlin,IONOS SE,217.154.195.87
+http,154.26.238.196,80,154.26.238.196:80,Elite,1222,US,United States,Rancho Cucamonga,Starcloud Global Pte. LTD,154.26.238.196
+http,102.0.44.184,8080,102.0.44.184:8080,Elite,1293,KE,Kenya,Nairobi,Airtel KE Mobile & Fixed Internet,102.0.44.184
+http,20.33.10.79,9480,20.33.10.79:9480,Elite,1360,ZA,South Africa,Johannesburg,Microsoft Corporation,20.33.10.79
+http,5.83.158.235,8443,5.83.158.235:8443,Elite,1471,DE,Germany,Kirchberg,Tom Gewiese,5.83.158.235
+http,190.2.214.147,999,190.2.214.147:999,Elite,1511,CO,Colombia,Bogotá,TV AZTECA SUCURSAL COLOMBIA,190.2.214.147
+http,24.153.226.234,8056,24.153.226.234:8056,Elite,1705,US,United States,Dallas,Charter Communications Inc,24.153.226.234
+http,191.102.68.22,8080,191.102.68.22:8080,Elite,1813,CO,Colombia,Cachipay,TV AZTECA SUCURSAL COLOMBIA,191.102.68.22
+http,193.33.157.24,8080,193.33.157.24:8080,Elite,1886,SY,Syria,Aleppo,High Speed For Internet Services L.L.C,193.33.157.24
+http,103.145.44.149,8090,103.145.44.149:8090,Elite,1917,BD,Bangladesh,Kaliakair,Brother's ICT Connectivity,103.145.44.150
+http,187.251.224.167,80,187.251.224.167:80,Elite,1971,MX,Mexico,San José de Durán,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",187.251.224.167
+http,143.0.203.173,8080,143.0.203.173:8080,Elite,2058,BR,Brazil,Jaci,Genesysnet Provedor De Internet Ltda ME,143.0.203.173
+http,102.213.179.66,8080,102.213.179.66:8080,Elite,2087,KE,Kenya,Nairobi,NEXT THING NETWORKS Limited,102.213.179.229
+http,202.160.174.83,8080,202.160.174.83:8080,Elite,2112,IN,India,Greater Noida,D2V-RIL,121.241.64.115
+http,195.62.50.236,8080,195.62.50.236:8080,Elite,2118,TR,Turkey,Istanbul,High Speed For Internet Services L.L.C,195.62.50.236
+http,223.207.102.130,8080,223.207.102.130:8080,Elite,2206,TH,Thailand,Udon Thani,Triple T Broadband Public Company Limited,223.207.102.130
+http,8.215.100.151,80,8.215.100.151:80,Elite,2263,ID,Indonesia,Jakarta,"Alibaba (US) Technology Co., Ltd.",8.215.100.151
+http,154.26.238.45,80,154.26.238.45:80,Elite,2311,US,United States,Rancho Cucamonga,Starcloud Global Pte. LTD,154.26.238.45
+http,122.152.48.137,8080,122.152.48.137:8080,Elite,2312,BD,Bangladesh,Maulavi Bāzār,Innovative Online Ltd,122.152.48.137
+http,103.179.84.185,8089,103.179.84.185:8089,Elite,2424,ID,Indonesia,Boyolali,PT CYB Media Group,103.179.84.185
