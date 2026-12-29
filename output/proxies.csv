@@ -1,5 +1,13 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,55,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,187.245.214.182,999,187.245.214.182:999,Elite,1316,MX,Mexico,Las Margaritas,"Mega Cable, S.A. de C.V.",206.135.43.2
-http,190.119.81.43,999,190.119.81.43:999,Elite,1994,PE,Peru,Chao,America Movil Peru S.A.C.,190.119.81.43
-http,210.8.69.106,808,210.8.69.106:808,Elite,2412,AU,Australia,Forest Lodge,AAPT Limited,210.8.69.106
+http,20.98.234.24,8080,20.98.234.24:8080,Elite,176,US,United States,Boydton,Microsoft Corporation,20.98.234.24
+http,176.111.37.5,39811,176.111.37.5:39811,Elite,1121,HK,Hong Kong,Tsim Sha Tsui,Cogento Backbone Limited,176.111.37.5
+http,139.59.1.14,80,139.59.1.14:80,Elite,1183,IN,India,Bengaluru,DIGITALOCEAN,139.59.1.14
+http,102.204.151.218,8080,102.204.151.218:8080,Elite,1202,KE,Kenya,Litein,KONNEKT Smart Life LTD,102.204.151.218
+http,20.33.10.79,443,20.33.10.79:443,Elite,1226,ZA,South Africa,Johannesburg,Microsoft Corporation,20.33.10.79
+http,181.78.27.39,999,181.78.27.39:999,Elite,1860,PY,Paraguay,Villa Oliva,Ufinet Paraguay S.A,181.78.27.38
+http,116.80.49.152,6000,116.80.49.152:6000,Elite,2008,JP,Japan,Shinjuku,InfoSphere,116.80.49.152
+http,114.34.145.135,8080,114.34.145.135:8080,Elite,2166,TW,Taiwan,Taoyuan,"Chunghwa Telecom Co., Ltd.",114.34.145.135
+http,103.138.27.125,8080,103.138.27.125:8080,Elite,2274,BD,Bangladesh,Dhaka,HelloTech Limited,103.96.104.122
+http,103.82.20.76,8080,103.82.20.76:8080,Elite,2338,VN,Vietnam,Dich Vong,INETACADEMY,171.224.189.66
+http,181.188.203.40,999,181.188.203.40:999,Elite,2341,EC,Ecuador,Montalvo,Ufinet Panama S.A.,181.188.203.40
+http,171.5.20.30,8080,171.5.20.30:8080,Elite,2351,TH,Thailand,Phuket,Advanced Wireless Network Company Limited,171.5.20.30
