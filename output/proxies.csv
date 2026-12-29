@@ -1,13 +1,10 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,20.98.234.24,8080,20.98.234.24:8080,Elite,176,US,United States,Boydton,Microsoft Corporation,20.98.234.24
-http,176.111.37.5,39811,176.111.37.5:39811,Elite,1121,HK,Hong Kong,Tsim Sha Tsui,Cogento Backbone Limited,176.111.37.5
-http,139.59.1.14,80,139.59.1.14:80,Elite,1183,IN,India,Bengaluru,DIGITALOCEAN,139.59.1.14
-http,102.204.151.218,8080,102.204.151.218:8080,Elite,1202,KE,Kenya,Litein,KONNEKT Smart Life LTD,102.204.151.218
-http,20.33.10.79,443,20.33.10.79:443,Elite,1226,ZA,South Africa,Johannesburg,Microsoft Corporation,20.33.10.79
-http,181.78.27.39,999,181.78.27.39:999,Elite,1860,PY,Paraguay,Villa Oliva,Ufinet Paraguay S.A,181.78.27.38
-http,116.80.49.152,6000,116.80.49.152:6000,Elite,2008,JP,Japan,Shinjuku,InfoSphere,116.80.49.152
-http,114.34.145.135,8080,114.34.145.135:8080,Elite,2166,TW,Taiwan,Taoyuan,"Chunghwa Telecom Co., Ltd.",114.34.145.135
-http,103.138.27.125,8080,103.138.27.125:8080,Elite,2274,BD,Bangladesh,Dhaka,HelloTech Limited,103.96.104.122
-http,103.82.20.76,8080,103.82.20.76:8080,Elite,2338,VN,Vietnam,Dich Vong,INETACADEMY,171.224.189.66
-http,181.188.203.40,999,181.188.203.40:999,Elite,2341,EC,Ecuador,Montalvo,Ufinet Panama S.A.,181.188.203.40
-http,171.5.20.30,8080,171.5.20.30:8080,Elite,2351,TH,Thailand,Phuket,Advanced Wireless Network Company Limited,171.5.20.30
+http,161.22.33.94,999,161.22.33.94:999,Elite,627,VE,Venezuela,Caracas,"THUNDERNET, C.A",161.22.33.94
+http,27.72.244.228,8080,27.72.244.228:8080,Elite,1325,VN,Vietnam,Hanoi,Newass2011xDSLHN,27.72.244.228
+http,177.234.217.43,999,177.234.217.43:999,Elite,1500,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.42
+http,177.128.115.198,999,177.128.115.198:999,Elite,1959,CL,Chile,Melipilla,Binet Networking Data Limitada,177.128.115.195
+http,38.226.251.66,999,38.226.251.66:999,Elite,2112,AR,Argentina,San Juan,SAN JUAN INNOVA S.E.,38.226.251.66
+http,106.104.177.158,60808,106.104.177.158:60808,Elite,2131,TW,Taiwan,Houli,Digital United Inc.,106.104.177.158
+http,181.78.195.137,999,181.78.195.137:999,Elite,2274,EC,Ecuador,Naranjito,Ufinet Panama S.A.,205.235.1.36
+http,161.22.33.195,999,161.22.33.195:999,Elite,2384,VE,Venezuela,Caracas,"THUNDERNET, C.A",161.22.33.195
+http,201.77.108.25,999,201.77.108.25:999,Elite,2419,MX,Mexico,Ciudad Jimenez,Raul Duarte Urita,201.77.108.80
