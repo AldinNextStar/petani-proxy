@@ -1,28 +1,35 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,170.80.200.246,999,170.80.200.246:999,Elite,332,DO,Dominican Republic,Santiago de los Caballeros,"RUDDY GONZALEZ DIGITAL MEDIA DOMINICANA, RGDIMAX, S.R.L",170.80.200.246
-http,38.210.160.159,8080,38.210.160.159:8080,Elite,364,CR,Costa Rica,San José,"Comunicaciones Metropolitanas METROCOM, S.A.",38.210.160.159
-http,134.209.92.170,2244,134.209.92.170:2244,Elite,452,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
-http,194.224.186.252,8000,194.224.186.252:8000,Elite,723,ES,Spain,Terrassa,TDENET (Red de servicios IP),194.224.186.252
-http,190.97.250.230,999,190.97.250.230:999,Elite,901,VE,Venezuela,Valle de La Pascua,Viginet C.A,190.97.250.230
-http,103.151.17.209,8080,103.151.17.209:8080,Elite,1004,IN,India,Aurangabad,Riyaz Internet Service Private Limited,103.151.17.42
-http,200.60.102.51,8080,200.60.102.51:8080,Elite,1020,PE,Peru,Santiago de Surco,Telefonica del Peru S.A.A.,200.60.102.51
-http,217.154.195.87,8888,217.154.195.87:8888,Elite,1136,DE,Germany,Berlin,IONOS SE,217.154.195.87
-http,154.26.238.196,80,154.26.238.196:80,Elite,1222,US,United States,Rancho Cucamonga,Starcloud Global Pte. LTD,154.26.238.196
-http,102.0.44.184,8080,102.0.44.184:8080,Elite,1293,KE,Kenya,Nairobi,Airtel KE Mobile & Fixed Internet,102.0.44.184
-http,20.33.10.79,9480,20.33.10.79:9480,Elite,1360,ZA,South Africa,Johannesburg,Microsoft Corporation,20.33.10.79
-http,5.83.158.235,8443,5.83.158.235:8443,Elite,1471,DE,Germany,Kirchberg,Tom Gewiese,5.83.158.235
-http,190.2.214.147,999,190.2.214.147:999,Elite,1511,CO,Colombia,Bogotá,TV AZTECA SUCURSAL COLOMBIA,190.2.214.147
-http,24.153.226.234,8056,24.153.226.234:8056,Elite,1705,US,United States,Dallas,Charter Communications Inc,24.153.226.234
-http,191.102.68.22,8080,191.102.68.22:8080,Elite,1813,CO,Colombia,Cachipay,TV AZTECA SUCURSAL COLOMBIA,191.102.68.22
-http,193.33.157.24,8080,193.33.157.24:8080,Elite,1886,SY,Syria,Aleppo,High Speed For Internet Services L.L.C,193.33.157.24
-http,103.145.44.149,8090,103.145.44.149:8090,Elite,1917,BD,Bangladesh,Kaliakair,Brother's ICT Connectivity,103.145.44.150
-http,187.251.224.167,80,187.251.224.167:80,Elite,1971,MX,Mexico,San José de Durán,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",187.251.224.167
-http,143.0.203.173,8080,143.0.203.173:8080,Elite,2058,BR,Brazil,Jaci,Genesysnet Provedor De Internet Ltda ME,143.0.203.173
-http,102.213.179.66,8080,102.213.179.66:8080,Elite,2087,KE,Kenya,Nairobi,NEXT THING NETWORKS Limited,102.213.179.229
-http,202.160.174.83,8080,202.160.174.83:8080,Elite,2112,IN,India,Greater Noida,D2V-RIL,121.241.64.115
-http,195.62.50.236,8080,195.62.50.236:8080,Elite,2118,TR,Turkey,Istanbul,High Speed For Internet Services L.L.C,195.62.50.236
-http,223.207.102.130,8080,223.207.102.130:8080,Elite,2206,TH,Thailand,Udon Thani,Triple T Broadband Public Company Limited,223.207.102.130
-http,8.215.100.151,80,8.215.100.151:80,Elite,2263,ID,Indonesia,Jakarta,"Alibaba (US) Technology Co., Ltd.",8.215.100.151
-http,154.26.238.45,80,154.26.238.45:80,Elite,2311,US,United States,Rancho Cucamonga,Starcloud Global Pte. LTD,154.26.238.45
-http,122.152.48.137,8080,122.152.48.137:8080,Elite,2312,BD,Bangladesh,Maulavi Bāzār,Innovative Online Ltd,122.152.48.137
-http,103.179.84.185,8089,103.179.84.185:8089,Elite,2424,ID,Indonesia,Boyolali,PT CYB Media Group,103.179.84.185
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,434,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
+http,38.199.250.2,999,38.199.250.2:999,Elite,513,MX,Mexico,Pueblo Hidalgo,MAYSNET S.A. de C.V,200.71.111.51
+http,134.209.92.170,2244,134.209.92.170:2244,Elite,655,NL,The Netherlands,Amsterdam,"DigitalOcean, LLC",134.209.92.170
+http,34.96.238.40,8080,34.96.238.40:8080,Elite,806,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
+http,194.224.186.252,8000,194.224.186.252:8000,Elite,876,ES,Spain,Terrassa,TDENET (Red de servicios IP),194.224.186.252
+http,91.210.117.184,8080,91.210.117.184:8080,Elite,985,UA,Ukraine,Odesa,Miratel Ltd,91.210.117.184
+http,103.227.187.73,6080,103.227.187.73:6080,Elite,1043,ID,Indonesia,Wirodayan,PT Master Star Network,103.227.187.73
+http,180.180.109.40,8080,180.180.109.40:8080,Elite,1055,TH,Thailand,Pattaya,TOT Public Company Limited,180.180.109.40
+http,52.66.75.162,443,52.66.75.162:443,Elite,1107,IN,India,Mumbai,Amazon Technologies Inc.,15.252.143.159
+http,27.147.215.42,8080,27.147.215.42:8080,Elite,1114,BD,Bangladesh,Dhaka,Link3 Technologies Limited,27.147.215.42
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1334,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1359,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1367,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,103.226.26.26,8080,103.226.26.26:8080,Elite,1490,MM,Myanmar,Hmaw Bi,"FIND SOLUTION AND SERVICES CO., LTD.",103.226.26.65
+http,177.242.147.118,999,177.242.147.118:999,Elite,1560,MX,Mexico,Puebla City,"Mega Cable, S.A. de C.V.",177.242.147.118
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1571,??,Unknown,-,-,102.244.78.57
+http,124.121.113.77,8080,124.121.113.77:8080,Elite,1574,TH,Thailand,Bangkok,TRUEBB,124.121.113.77
+http,177.234.217.46,999,177.234.217.46:999,Elite,1623,EC,Ecuador,Quito,Ufinet Panama S.A.,177.234.217.42
+http,160.25.250.57,8080,160.25.250.57:8080,Elite,1657,ID,Indonesia,Medan,PT Mms Digital Communication,160.25.250.58
+http,116.204.166.199,8080,116.204.166.199:8080,Elite,1734,TR,Turkey,Antakya,High Speed For Internet Services L.L.C,116.204.166.199
+http,154.26.238.196,80,154.26.238.196:80,Elite,1750,US,United States,Rancho Cucamonga,Starcloud Global Pte. LTD,154.26.238.196
+http,102.0.35.244,8080,102.0.35.244:8080,Elite,1756,KE,Kenya,Nairobi,Airtel KE Mobile & Fixed Internet,102.0.35.244
+http,186.208.81.214,3129,186.208.81.214:3129,Elite,1771,BR,Brazil,Passo Fundo,RazaoInfo Internet Ltda,186.208.81.214
+http,45.224.22.63,999,45.224.22.63:999,Elite,1784,EC,Ecuador,Santa Ana de Vuelta Larga,Ufinet Panama S.A.,45.224.22.60
+http,38.137.199.11,999,38.137.199.11:999,Elite,1794,PE,Peru,Chiclayo,TELECABLE CHICLIN DEL VALLES,38.137.199.3
+http,5.83.158.235,8443,5.83.158.235:8443,Elite,1813,DE,Germany,Kirchberg,Tom Gewiese,5.83.158.235
+http,51.194.196.21,999,51.194.196.21:999,Elite,1827,CO,Colombia,Choachí,TVYMAS,51.194.196.21
+http,217.154.195.87,8888,217.154.195.87:8888,Elite,1887,DE,Germany,Berlin,IONOS SE,217.154.195.87
+http,45.188.229.143,999,45.188.229.143:999,Elite,1907,EC,Ecuador,Cuenca,LOJANOS TELECOMUNICACIONES (ASTRONETV) CIA. LTDA,181.78.196.39
+http,177.66.42.70,999,177.66.42.70:999,Elite,2079,BR,Brazil,Santo Cristo,Magnos A. Both e Cia Ltda,177.66.42.70
+http,180.194.19.96,8080,180.194.19.96:8080,Elite,2126,PH,Philippines,Dipolog City,Philippine Long Distance Telephone Co.,180.194.19.96
+http,181.233.50.233,8787,181.233.50.233:8787,Elite,2187,EC,Ecuador,Loja,Optilink CIA Ltda,181.188.228.201
+http,176.88.65.178,8080,176.88.65.178:8080,Elite,2199,TR,Türkiye,Kilis,Superonline Iletisim Hizmetleri A.S.,176.88.65.178
+http,49.147.64.68,8082,49.147.64.68:8082,Elite,2390,PH,Philippines,Santa Rosa,Philippine Long Distance Telephone Co.,49.144.209.15
