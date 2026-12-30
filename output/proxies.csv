@@ -1,11 +1,22 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,249,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
-http,145.220.227.25,1080,145.220.227.25:1080,Elite,536,NL,The Netherlands,Utrecht,SURFnet III d,145.220.227.25
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1226,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1273,??,Unknown,-,-,102.244.78.57
-http,194.224.186.252,8000,194.224.186.252:8000,Elite,1564,ES,Spain,Terrassa,TDENET (Red de servicios IP),194.224.186.252
-http,129.222.204.27,10000,129.222.204.27:10000,Elite,2001,NG,Nigeria,Lagos,Space Exploration Technologies Corporation,129.222.204.27
-http,103.213.131.227,8080,103.213.131.227:8080,Elite,2247,ID,Indonesia,Jakarta,PT. MNC Kabel Mediacom,103.213.131.227
-http,38.252.88.250,999,38.252.88.250:999,Elite,2284,CO,Colombia,Envigado,Tevecom S.A.S,38.252.88.7
-http,154.59.56.79,999,154.59.56.79:999,Elite,2359,VE,Venezuela,Santa Cruz de Mora,Cogent Communications,154.59.56.77
-http,202.160.174.83,8080,202.160.174.83:8080,Elite,2390,IN,India,Greater Noida,D2V-RIL,121.241.64.115
+http,200.24.154.198,8080,200.24.154.198:8080,Elite,448,EC,Ecuador,Portoviejo,Ufinet Panama S.A.,200.24.154.198
+http,81.168.119.85,5443,81.168.119.85:5443,Elite,548,GB,United Kingdom,Maidenhead,Iomart Cloud Services Limited,81.168.119.85
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1200,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1207,??,Unknown,-,-,102.244.78.57
+http,180.191.121.151,8080,180.191.121.151:8080,Elite,1216,PH,Philippines,Quezon City,Globe Telecom,122.54.215.128
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1230,??,Unknown,-,-,102.244.78.57
+http,103.247.23.201,8080,103.247.23.201:8080,Elite,1301,ID,Indonesia,Ngawi,PT wifian Solution,103.247.23.201
+http,38.210.179.39,999,38.210.179.39:999,Elite,1407,MX,Mexico,Alfajayucan,Jair Lozano / Intercom Internet,38.210.179.39
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1456,??,Unknown,-,-,102.244.78.57
+http,202.160.174.83,8080,202.160.174.83:8080,Elite,1634,IN,India,Greater Noida,D2V-RIL,121.241.64.115
+http,109.172.80.158,443,109.172.80.158:443,Elite,1726,NL,The Netherlands,Rotterdam,"RACKTECH CO., LTD.",104.28.219.183
+http,121.241.64.115,8080,121.241.64.115:8080,Elite,1756,IN,India,Budhāna,Tata Communications Limited,121.241.64.115
+http,213.169.33.12,8001,213.169.33.12:8001,Elite,1772,BG,Bulgaria,Sofia,A1 Bulgaria EAD,213.169.33.7
+http,152.230.229.69,999,152.230.229.69:999,Elite,1871,CL,Chile,Iquique,Gtd Internet S.A.,152.230.229.69
+http,180.191.229.193,5050,180.191.229.193:5050,Elite,2246,PH,Philippines,Talisay City,Globe Telecom,180.191.229.193
+http,49.146.130.71,8082,49.146.130.71:8082,Elite,2293,PH,Philippines,Bacolod City,Philippine Long Distance Telephone Co.,49.146.130.71
+http,49.146.233.166,8081,49.146.233.166:8081,Elite,2409,PH,Philippines,Cebu City,Philippine Long Distance Telephone Co.,49.146.233.166
+http,177.234.211.175,999,177.234.211.175:999,Elite,2419,EC,Ecuador,Naranjal,VUELATECHNOLOGY,177.234.211.174
+http,49.150.19.241,8080,49.150.19.241:8080,Elite,2422,PH,Philippines,Gerona,Philippine Long Distance Telephone Co.,49.150.19.241
+http,179.48.25.1,8097,179.48.25.1:8097,Elite,2438,BR,Brazil,Timon,Viana Telecom LTDA,179.48.26.14
+http,217.154.195.87,8888,217.154.195.87:8888,Elite,2459,DE,Germany,Berlin,IONOS SE,217.154.195.87
