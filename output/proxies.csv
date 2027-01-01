@@ -1,16 +1,16 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,185.28.119.138,443,185.28.119.138:443,Elite,302,US,United States,Los Angeles,BlueVPS OU,185.28.119.138
-http,34.96.238.40,8080,34.96.238.40:8080,Elite,900,HK,Hong Kong,Hong Kong,Google LLC,34.96.238.40
-http,103.145.34.7,1111,103.145.34.7:1111,Elite,1124,ID,Indonesia,Umbulan Tebingsuluh,PT Lintas Data Multimedia,103.145.34.7
-http,103.176.96.91,8081,103.176.96.91:8081,Elite,1145,ID,Indonesia,Jakarta,PT Global Sarana Elektronika,103.176.97.27
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1344,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1375,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8082,102.244.78.61:8082,Elite,1377,??,Unknown,-,-,102.244.78.57
-http,102.244.78.61,8085,102.244.78.61:8085,Elite,1379,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
-http,38.210.179.45,999,38.210.179.45:999,Elite,1565,MX,Mexico,Alfajayucan,Jair Lozano / Intercom Internet,38.210.179.77
-http,126.209.53.120,8082,126.209.53.120:8082,Elite,1687,PH,Philippines,Manila,Infinivan Incoporated,126.209.53.120
-http,38.19.43.79,999,38.19.43.79:999,Elite,1780,CO,Colombia,Bogotá,Super Redes S.A.S,38.19.43.76
-http,143.95.220.183,8888,143.95.220.183:8888,Elite,1815,BR,Brazil,Vinhedo,Oracle Corporation,104.28.205.187
-http,45.198.10.41,9191,45.198.10.41:9191,Elite,2151,ID,Indonesia,Colomadu,PT Jaringan Lintas Artha,45.198.10.41
-http,24.5.246.43,8080,24.5.246.43:8080,Elite,2240,US,United States,San Jose,"Comcast Cable Communications, LLC",24.5.246.43
-http,164.77.99.83,808,164.77.99.83:808,Elite,2259,CL,Chile,Las Condes,Entel Chile S.A.,164.77.99.82
+http,67.180.11.208,80,67.180.11.208:80,Elite,559,US,United States,Vallejo,"Comcast Cable Communications, LLC",67.180.11.208
+http,165.154.162.73,8888,165.154.162.73:8888,Elite,796,US,United States,Los Angeles,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,165.154.162.73
+http,102.244.78.61,8085,102.244.78.61:8085,Elite,1342,??,Unknown,-,-,102.244.78.57
+http,122.187.52.182,8080,122.187.52.182:8080,Elite,1351,IN,India,New Delhi,BHARTI,122.187.52.182
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1355,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1360,??,Unknown,-,-,102.244.78.57
+http,115.69.216.2,9911,115.69.216.2:9911,Elite,1498,ID,Indonesia,Jagirsidosermo,DWP Customer Surabaya,36.93.221.197
+http,77.50.183.34,8080,77.50.183.34:8080,Elite,1543,RU,Russia,Moscow,StarLink Telecom Network,77.50.183.37
+http,116.80.77.57,6000,116.80.77.57:6000,Elite,1911,JP,Japan,Shinjuku,InfoSphere,116.80.77.57
+http,116.80.83.131,6000,116.80.83.131:6000,Elite,1935,JP,Japan,Shinjuku,InfoSphere,116.80.83.131
+http,85.116.179.6,8080,85.116.179.6:8080,Elite,2090,KZ,Kazakhstan,Ust-Kamenogorsk,Freedom Data Centers LLP,85.116.179.6
+http,38.226.243.219,8080,38.226.243.219:8080,Elite,2093,ID,Indonesia,Cikampek,PT Putra Garsel Interkoneksi,38.226.243.219
+http,14.170.154.193,19132,14.170.154.193:19132,Elite,2145,VN,Vietnam,Thai Nguyen,VNPT-VNNIC,14.170.154.193
+http,181.225.96.49,999,181.225.96.49:999,Elite,2161,CO,Colombia,Rovira,TV AZTECA SUCURSAL COLOMBIA,201.46.124.48
+http,103.175.202.138,8090,103.175.202.138:8090,Elite,2451,ID,Indonesia,Batulicin,PT Ameera Mega Buana,103.175.202.138
