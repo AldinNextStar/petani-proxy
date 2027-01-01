@@ -1,20 +1,22 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,185.28.119.138,443,185.28.119.138:443,Elite,273,??,Unknown,-,-,185.28.119.138
-http,100.6.81.109,8888,100.6.81.109:8888,Elite,755,??,Unknown,-,-,149.245.85.199
-http,77.42.95.221,8888,77.42.95.221:8888,Elite,1113,??,Unknown,-,-,37.19.196.123
-http,125.25.167.199,8080,125.25.167.199:8080,Elite,1217,??,Unknown,-,-,125.25.167.199
-http,102.244.78.61,8086,102.244.78.61:8086,Elite,1347,??,Unknown,-,-,102.244.78.57
-http,177.229.193.3,8080,177.229.193.3:8080,Elite,1545,??,Unknown,-,-,177.229.193.3
-http,122.187.52.182,8080,122.187.52.182:8080,Elite,1577,??,Unknown,-,-,122.187.52.182
-http,102.244.78.61,8083,102.244.78.61:8083,Elite,1737,??,Unknown,-,-,102.244.78.57
-http,116.80.83.131,6000,116.80.83.131:6000,Elite,1996,??,Unknown,-,-,116.80.83.131
-http,116.80.80.185,6000,116.80.80.185:6000,Elite,2020,??,Unknown,-,-,116.80.80.185
-http,38.226.243.129,8080,38.226.243.129:8080,Elite,2166,??,Unknown,-,-,38.226.243.129
-http,101.255.107.86,8085,101.255.107.86:8085,Elite,2177,??,Unknown,-,-,101.255.107.86
-http,163.223.78.87,3127,163.223.78.87:3127,Elite,2206,??,Unknown,-,-,163.223.78.87
-http,210.8.69.106,808,210.8.69.106:808,Elite,2350,??,Unknown,-,-,210.8.69.106
-http,165.154.162.73,8888,165.154.162.73:8888,Elite,2354,??,Unknown,-,-,165.154.162.73
-http,103.54.171.46,8080,103.54.171.46:8080,Elite,2392,??,Unknown,-,-,103.54.171.46
-http,103.151.17.209,8080,103.151.17.209:8080,Elite,2439,??,Unknown,-,-,103.151.17.42
-http,110.173.190.153,8080,110.173.190.153:8080,Elite,2457,??,Unknown,-,-,110.173.190.153
-http,119.159.233.2,8080,119.159.233.2:8080,Elite,2468,??,Unknown,-,-,119.159.233.2
+http,198.199.86.11,8080,198.199.86.11:8080,Elite,158,US,United States,North Bergen,"DigitalOcean, LLC",198.199.86.11
+http,137.175.22.196,1088,137.175.22.196:1088,Elite,567,US,United States,San Jose,PEG TECH INC,137.175.22.196
+http,181.188.203.40,999,181.188.203.40:999,Elite,776,EC,Ecuador,Montalvo,Ufinet Panama S.A.,181.188.203.47
+http,100.6.81.109,8888,100.6.81.109:8888,Elite,1063,US,United States,Bethel Park,Verizon Business,136.176.224.60
+http,180.190.76.153,8082,180.190.76.153:8082,Elite,1125,PH,Philippines,Cagayan de Oro,Globe Telecom,180.190.76.153
+http,38.226.243.145,8080,38.226.243.145:8080,Elite,1135,ID,Indonesia,Santosa,PT Putra Garsel Interkoneksi,38.226.243.145
+http,103.81.255.141,8080,103.81.255.141:8080,Elite,1197,ID,Indonesia,Rengasdengklok,PT. Nusa Jaya Prasetyo,103.81.254.141
+http,196.251.193.241,8083,196.251.193.241:8083,Elite,1214,ZA,South Africa,Brits,Info-Gro (PTY) Ltd,196.251.193.116
+http,89.43.132.226,8080,89.43.132.226:8080,Elite,1320,SY,Syria,Ad Dānā,High Speed For Internet Services L.L.C,89.43.132.226
+http,195.62.50.201,8080,195.62.50.201:8080,Elite,1399,TR,Turkey,Istanbul,High Speed For Internet Services L.L.C,195.62.50.201
+http,38.211.68.70,999,38.211.68.70:999,Elite,1430,CO,Colombia,Popayán,Cogent Communications,38.211.68.70
+http,181.232.191.248,999,181.232.191.248:999,Elite,1450,DO,Dominican Republic,Santo Domingo Este,Airtime Technology SRL,181.232.191.255
+http,187.245.214.246,999,187.245.214.246:999,Elite,1568,MX,Mexico,Las Margaritas,"Mega Cable, S.A. de C.V.",206.135.43.2
+http,1.1.189.58,8080,1.1.189.58:8080,Elite,1878,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,1.1.189.58
+http,122.187.52.182,8080,122.187.52.182:8080,Elite,2037,IN,India,New Delhi,BHARTI,122.187.52.182
+http,69.171.214.128,999,69.171.214.128:999,Elite,2236,MX,Mexico,Cortazar,Ipxo LLC,69.171.214.138
+http,176.88.6.212,8080,176.88.6.212:8080,Elite,2240,TR,Turkey,Istanbul,Superonline Iletisim Hizmetleri A.S.,176.88.6.212
+http,202.57.2.19,443,202.57.2.19:443,Elite,2266,ID,Indonesia,Medan,Primanet - ISP,202.57.2.19
+http,27.124.81.146,8080,27.124.81.146:8080,Elite,2268,ID,Indonesia,Pamulang,PT. JAWA POS NATIONAL NETWORK MEDIALINK,27.124.81.146
+http,8.215.101.200,7777,8.215.101.200:7777,Elite,2468,ID,Indonesia,Jakarta,"Alibaba (US) Technology Co., Ltd.",8.215.101.200
+http,179.43.187.120,8080,179.43.187.120:8080,Elite,2472,CH,Switzerland,Rümlang,Private Layer INC,179.43.187.120
