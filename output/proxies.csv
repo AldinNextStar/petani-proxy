@@ -1,22 +1,22 @@
 protocol,ip,port,proxy,anonymity,latency_ms,country_code,country,city,isp,egress_ip
-http,198.199.86.11,8080,198.199.86.11:8080,Elite,158,US,United States,North Bergen,"DigitalOcean, LLC",198.199.86.11
-http,137.175.22.196,1088,137.175.22.196:1088,Elite,567,US,United States,San Jose,PEG TECH INC,137.175.22.196
-http,181.188.203.40,999,181.188.203.40:999,Elite,776,EC,Ecuador,Montalvo,Ufinet Panama S.A.,181.188.203.47
-http,100.6.81.109,8888,100.6.81.109:8888,Elite,1063,US,United States,Bethel Park,Verizon Business,136.176.224.60
-http,180.190.76.153,8082,180.190.76.153:8082,Elite,1125,PH,Philippines,Cagayan de Oro,Globe Telecom,180.190.76.153
-http,38.226.243.145,8080,38.226.243.145:8080,Elite,1135,ID,Indonesia,Santosa,PT Putra Garsel Interkoneksi,38.226.243.145
-http,103.81.255.141,8080,103.81.255.141:8080,Elite,1197,ID,Indonesia,Rengasdengklok,PT. Nusa Jaya Prasetyo,103.81.254.141
-http,196.251.193.241,8083,196.251.193.241:8083,Elite,1214,ZA,South Africa,Brits,Info-Gro (PTY) Ltd,196.251.193.116
-http,89.43.132.226,8080,89.43.132.226:8080,Elite,1320,SY,Syria,Ad Dānā,High Speed For Internet Services L.L.C,89.43.132.226
-http,195.62.50.201,8080,195.62.50.201:8080,Elite,1399,TR,Turkey,Istanbul,High Speed For Internet Services L.L.C,195.62.50.201
-http,38.211.68.70,999,38.211.68.70:999,Elite,1430,CO,Colombia,Popayán,Cogent Communications,38.211.68.70
-http,181.232.191.248,999,181.232.191.248:999,Elite,1450,DO,Dominican Republic,Santo Domingo Este,Airtime Technology SRL,181.232.191.255
-http,187.245.214.246,999,187.245.214.246:999,Elite,1568,MX,Mexico,Las Margaritas,"Mega Cable, S.A. de C.V.",206.135.43.2
-http,1.1.189.58,8080,1.1.189.58:8080,Elite,1878,TH,Thailand,Khwaeng Thung Song Hong,TOT Public Company Limited,1.1.189.58
-http,122.187.52.182,8080,122.187.52.182:8080,Elite,2037,IN,India,New Delhi,BHARTI,122.187.52.182
-http,69.171.214.128,999,69.171.214.128:999,Elite,2236,MX,Mexico,Cortazar,Ipxo LLC,69.171.214.138
-http,176.88.6.212,8080,176.88.6.212:8080,Elite,2240,TR,Turkey,Istanbul,Superonline Iletisim Hizmetleri A.S.,176.88.6.212
-http,202.57.2.19,443,202.57.2.19:443,Elite,2266,ID,Indonesia,Medan,Primanet - ISP,202.57.2.19
-http,27.124.81.146,8080,27.124.81.146:8080,Elite,2268,ID,Indonesia,Pamulang,PT. JAWA POS NATIONAL NETWORK MEDIALINK,27.124.81.146
-http,8.215.101.200,7777,8.215.101.200:7777,Elite,2468,ID,Indonesia,Jakarta,"Alibaba (US) Technology Co., Ltd.",8.215.101.200
-http,179.43.187.120,8080,179.43.187.120:8080,Elite,2472,CH,Switzerland,Rümlang,Private Layer INC,179.43.187.120
+http,109.172.80.158,443,109.172.80.158:443,Elite,474,NL,The Netherlands,Rotterdam,"RACKTECH CO., LTD.",104.28.219.181
+http,217.154.195.87,8888,217.154.195.87:8888,Elite,585,DE,Germany,Berlin,IONOS SE,217.154.195.87
+http,186.248.245.158,8080,186.248.245.158:8080,Elite,654,BR,Brazil,Belo Horizonte,AMERICAN TOWER DO BRASIL-COMUNICAÇÂO MULTIMÍDIA LT,186.248.245.158
+http,102.244.78.61,8086,102.244.78.61:8086,Elite,1018,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8082,102.244.78.61:8082,Elite,1026,??,Unknown,-,-,102.244.78.57
+http,102.244.78.61,8083,102.244.78.61:8083,Elite,1245,CM,Cameroon,Garoua,Orange CAM INTERNET,102.244.78.57
+http,38.80.12.142,999,38.80.12.142:999,Elite,1441,DO,Dominican Republic,San Cristobal,Cogent Communications,38.80.12.142
+http,185.226.0.97,8081,185.226.0.97:8081,Elite,1461,MK,North Macedonia,Skopje,INTERSPACE DOOEL Skopje,185.226.0.97
+http,116.80.77.121,6000,116.80.77.121:6000,Elite,1802,JP,Japan,Shinjuku,InfoSphere,116.80.77.121
+http,45.198.32.137,8080,45.198.32.137:8080,Elite,1824,ID,Indonesia,Weleri,PT Global Media Data Prima,45.198.32.137
+http,116.80.58.42,6000,116.80.58.42:6000,Elite,1864,JP,Japan,Shinjuku,InfoSphere,116.80.58.42
+http,103.247.23.202,8080,103.247.23.202:8080,Elite,1881,ID,Indonesia,Ngawi,PT wifian Solution,103.247.23.202
+http,186.33.5.13,8080,186.33.5.13:8080,Elite,1950,GT,Guatemala,Guatemala City,Ufinet Panama S.A.,186.33.5.13
+http,94.20.247.34,8080,94.20.247.34:8080,Elite,1980,AZ,Azerbaijan,Baku,Delta Telecom,94.20.247.34
+http,89.19.59.146,3129,89.19.59.146:3129,Elite,2045,US,United States,Philadelphia,WS Telecom Inc,45.66.35.41
+http,102.0.28.78,8083,102.0.28.78:8083,Elite,2066,KE,Kenya,Nairobi,Airtel KE Mobile & Fixed Internet,102.0.28.78
+http,195.226.213.254,8888,195.226.213.254:8888,Elite,2193,UA,Ukraine,Fontanka,Private Enterprise KTV AIDA,195.226.213.254
+http,38.19.43.79,999,38.19.43.79:999,Elite,2216,CO,Colombia,Bogotá,Super Redes S.A.S,38.19.43.76
+http,200.49.99.78,9991,200.49.99.78:9991,Elite,2336,AR,Argentina,Santa Fe,Telecom Argentina S.A,200.49.99.78
+http,102.204.151.210,8080,102.204.151.210:8080,Elite,2359,KE,Kenya,Litein,KONNEKT Smart Life LTD,102.204.151.210
+http,77.240.102.149,800,77.240.102.149:800,Elite,2378,CZ,Czechia,Prague,Druzstvo EUROSIGNAL,77.240.102.149
